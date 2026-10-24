@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -35,7 +36,9 @@ class ControllerTests(unittest.TestCase):
             self.assertEqual(result, 1)
             restored = json.loads(secrets_path.read_text(encoding="utf-8"))
             self.assertEqual(restored, original)
-            self.assertEqual(secrets_path.stat().st_mode & 0o777, 0o600)
+            if os.name != "nt":
+                # Windows does not model POSIX permission bits (chmod 0600 reports 0o666).
+                self.assertEqual(secrets_path.stat().st_mode & 0o777, 0o600)
 
     def test_read_profile_meta_parses_version_headers(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_dir:

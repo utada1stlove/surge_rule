@@ -207,7 +207,7 @@ write_templates() {
     v6_bin="$(binary_path 6)"
     install -d -m 0755 "$SYSTEMD_DIR"
 
-    cat > "${SYSTEMD_DIR}/snell-v5@.service" <<'UNIT_V5'
+    cat > "${SYSTEMD_DIR}/snell-v5@.service" <<UNIT_V5
 [Unit]
 Description=Snell v5 user %i
 After=network-online.target
@@ -215,7 +215,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/local/libexec/snell/v5/5.0.1/snell-server -c /etc/snell-users/%i.conf
+ExecStart=${v5_bin} -c ${USER_CONFIG_DIR}/%i.conf
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=65536
@@ -225,7 +225,7 @@ NoNewPrivileges=true
 WantedBy=multi-user.target
 UNIT_V5
 
-    cat > "${SYSTEMD_DIR}/snell-v6@.service" <<'UNIT_V6'
+    cat > "${SYSTEMD_DIR}/snell-v6@.service" <<UNIT_V6
 [Unit]
 Description=Snell v6 user %i
 After=network-online.target
@@ -233,7 +233,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/local/libexec/snell/v6/6.0.0-rc2/snell-server -c /etc/snell-users/%i.conf
+ExecStart=${v6_bin} -c ${USER_CONFIG_DIR}/%i.conf
 Restart=on-failure
 RestartSec=3
 LimitNOFILE=65536

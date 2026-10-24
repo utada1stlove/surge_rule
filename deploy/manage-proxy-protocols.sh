@@ -208,7 +208,7 @@ snell_version_dir() {
 
 install_snell() {
     local major="$1"
-    local url version expected version_dir temporary download binary
+    local url version expected version_dir temporary download binary had_previous
     local backup=""
 
     case "$major" in
@@ -234,6 +234,10 @@ install_snell() {
     need_command sha256sum
 
     version_dir="$(snell_version_dir "$major")"
+    had_previous="false"
+    if [[ -e "${version_dir}/snell-server" || -e "${SYSTEMD_DIR}/snell-v${major}@.service" ]]; then
+        had_previous="true"
+    fi
     install -d -m 0755 "$version_dir"
     temporary="$(mktemp -d)"
     download="${temporary}/snell-server-v${version}.zip"
@@ -249,7 +253,7 @@ install_snell() {
         die "Snell binary checksum mismatch"
     fi
 
-    if [[ -e "$version_dir" || -e "${SYSTEMD_DIR}/snell-v${major}@.service" ]]; then
+    if [[ "$had_previous" == "true" ]]; then
         backup="$(backup_paths "snell-before-v${major}" "$version_dir" "${SYSTEMD_DIR}/snell-v${major}@.service" | head -n 1)"
         [[ -n "$backup" ]] && log "backup: $backup"
     fi
@@ -431,11 +435,32 @@ install_anytls() {
     rm -rf "$temporary"
 }
 
+anytls_port_from_unit() {
+    local port=""
+    if [[ -r "$ANYTLS_UNIT" ]]; then
+        port="$(sed -n 's/.*-l 0\.0\.0\.0:\([0-9][0-9]*\).*/\1/p' "$ANYTLS_UNIT" | head -n 1)"
+    fi
+    printf '%s\n' "$port"
+}
+
+resolve_anytls_port() {
+    local fallback="${1:-${ANYTLS_PORT:-50014}}" port
+    port="$(anytls_port_from_unit)"
+    printf '%s\n' "${port:-$fallback}"
+}
+
 anytls_status() {
-    local port="${1:-50014}"
+    local fallback="${1:-${ANYTLS_PORT:-50014}}" port origin
+    port="$(anytls_port_from_unit)"
+    if [[ -n "$port" ]]; then
+        origin="from unit"
+    else
+        port="$fallback"
+        origin="expected, not installed"
+    fi
     printf 'AnyTLS service: %s\n' "$(systemctl is-active anytls-native.service 2>/dev/null || true)"
     printf 'AnyTLS version: %s\n' "$ANYTLS_VERSION"
-    printf 'AnyTLS port: %s\n' "$port"
+    printf 'AnyTLS port: %s (%s)\n' "$port" "$origin"
     printf 'AnyTLS env: %s\n' "$([[ -f "$ANYTLS_ENV" ]] && printf present || printf missing)"
 }
 
@@ -482,9 +507,9 @@ status_all() {
         printf 'systemd: %s\n' "$(systemctl --version | head -n 1)"
     fi
     snell_status
-    anytls_status "${ANYTLS_PORT:-50014}"
+    anytls_status
     if [[ "$show_secrets" == "--show-secrets" ]]; then
-        [[ -f "$ANYTLS_ENV" ]] && anytls_node_line "${ANYTLS_PORT:-50014}" --show-secrets
+        [[ -f "$ANYTLS_ENV" ]] && anytls_node_line "$(resolve_anytls_port)" --show-secrets
         [[ -d "$SNELL_USER_CONFIG_DIR" ]] && warn "use snell-userctl.sh show NAME --show-secrets for Snell users"
     fi
 }

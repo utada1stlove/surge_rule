@@ -23,6 +23,21 @@ renderer = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(renderer)
 
 
+def symlinks_supported() -> bool:
+    """Activation publishes a `current` symlink; Windows needs a privilege to create one."""
+    try:
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "target"
+            target.mkdir()
+            (Path(directory) / "link").symlink_to(target)
+        return True
+    except (OSError, NotImplementedError):
+        return False
+
+
+SYMLINKS_SUPPORTED = symlinks_supported()
+
+
 TEMPLATE = """#!MANAGED-CONFIG __MANAGED_CONFIG_URL__ interval=86400 strict=false
 [General]
 dns-server = system
@@ -154,6 +169,7 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(renderer.RenderError):
             renderer.validate_substore("<!doctype html><html>error</html>")
 
+    @unittest.skipUnless(SYMLINKS_SUPPORTED, "activation publishes a symlink; needs Windows Developer Mode")
     def test_main_success_then_broken_template_keeps_current(self) -> None:
         config_path, secrets_path = self.write_config()
         template_map = {
@@ -180,6 +196,7 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertEqual(current.resolve(), first_release)
 
+    @unittest.skipUnless(SYMLINKS_SUPPORTED, "activation publishes a symlink; needs Windows Developer Mode")
     def test_main_retries_stale_manifest(self) -> None:
         config_path, secrets_path = self.write_config()
         template_map = {

@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import base64
-import fcntl
 import ipaddress
 import json
 import os
@@ -18,6 +17,11 @@ import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+try:  # POSIX advisory locking; Windows has no flock(2), so the lock degrades
+    import fcntl
+except ImportError:  # pragma: no cover - exercised only on Windows
+    fcntl = None  # type: ignore[assignment]
 
 PLACEHOLDER_RE = re.compile(r"__[A-Z][A-Z0-9_]*__")
 PROFILE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
@@ -296,11 +300,14 @@ def main() -> int:
     args = parser.parse_args()
     try:
         config, secrets_path = load_json(Path(args.config)), Path(args.secrets)
-        if secrets_path.stat().st_mode & 0o077:
+        # POSIX mode bits are synthetic on Windows (chmod 0600 still reports 0o666),
+        # and this renderer only runs on the Linux VPS, so keep the guard POSIX-only.
+        if os.name != "nt" and secrets_path.stat().st_mode & 0o077:
             raise RenderError(f"secrets file permissions must be 0600: {secrets_path}")
         secrets = load_json(secrets_path); root = Path(config.get("output_root", "/var/lib/surge-profile")); root.mkdir(parents=True, exist_ok=True)
         with (root / ".render.lock").open("a+", encoding="utf-8") as lock:
-            fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+            if fcntl is not None:
+                fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
             manifest_url = https_url(config.get("manifest_url"), "manifest_url")
             timeout = int(config.get("timeout_seconds", 30))
             # raw.githubusercontent.com can briefly serve a stale manifest after a
