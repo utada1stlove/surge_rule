@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-11-28T03:53:53.553Z
+# fetched-at: 2026-11-29T03:02:04.111Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-11-28T03:53:55.236Z
-# deduped-against: diy+generated (324510 rules)
+# deduped-at: 2026-11-29T03:02:06.279Z
+# deduped-against: diy+generated (324905 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -27749,7 +27749,6 @@ DOMAIN-SUFFIX,bannerporno.com
 DOMAIN-SUFFIX,bannerpress.it
 DOMAIN-SUFFIX,bannerpromotion.it
 DOMAIN-SUFFIX,bannerrage.com
-DOMAIN-SUFFIX,banners.babylon-x.com
 DOMAIN-SUFFIX,banners.beevpn.com
 DOMAIN-SUFFIX,banners.beted.com
 DOMAIN-SUFFIX,banners.clubworldgroup.com
@@ -54257,7 +54256,6 @@ DOMAIN-SUFFIX,hits.sys.lv
 DOMAIN-SUFFIX,hits.zdnet.co.kr
 DOMAIN-SUFFIX,hitslog.com
 DOMAIN-SUFFIX,hitsteps.com
-DOMAIN-SUFFIX,hittail.com
 DOMAIN-SUFFIX,hitubt.xyz
 DOMAIN-SUFFIX,hiug862dj0.com
 DOMAIN-SUFFIX,hiuplq.diretta.it
@@ -55876,7 +55874,6 @@ DOMAIN-SUFFIX,iad0ssl.pconline.com.cn
 DOMAIN-SUFFIX,iadc.qwapi.com
 DOMAIN-SUFFIX,iadctest.qwapi.com
 DOMAIN-SUFFIX,iadmatvideo.nosdn.127.net
-DOMAIN-SUFFIX,iadnet.com
 DOMAIN-SUFFIX,iadnsamqheemb.space
 DOMAIN-SUFFIX,iadoremakingpics.com
 DOMAIN-SUFFIX,iadpush.com
@@ -96367,6 +96364,7 @@ DOMAIN-SUFFIX,t.miamihurricanes.com
 DOMAIN-SUFFIX,t.mmaeast.com
 DOMAIN-SUFFIX,t.mowersdirect.com
 DOMAIN-SUFFIX,t.msz-bahn.de
+DOMAIN-SUFFIX,t.news.browns-restaurants.co.uk
 DOMAIN-SUFFIX,t.newsletter.thetimes.co.uk
 DOMAIN-SUFFIX,t.nusports.com
 DOMAIN-SUFFIX,t.optiwizehealth.com
@@ -97727,7 +97725,6 @@ DOMAIN-SUFFIX,theatresintotales.com
 DOMAIN-SUFFIX,theavesuppage.shop
 DOMAIN-SUFFIX,thebaicidylls.com
 DOMAIN-SUFFIX,theblackdeath.ru
-DOMAIN-SUFFIX,thebugs.ws
 DOMAIN-SUFFIX,thechargenews.com
 DOMAIN-SUFFIX,thechleads.pro
 DOMAIN-SUFFIX,thechronicles2.xyz
