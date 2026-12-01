@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-11-30T03:25:52.296Z
+# fetched-at: 2026-12-01T10:54:07.838Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-11-30T03:25:54.201Z
-# deduped-against: diy+generated (325278 rules)
+# deduped-at: 2026-12-01T10:54:10.233Z
+# deduped-against: diy+generated (325627 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -104413,6 +104413,7 @@ DOMAIN-SUFFIX,viaxmr.com
 DOMAIN-SUFFIX,vibber.download
 DOMAIN-SUFFIX,viblanckupwuk.site
 DOMAIN-SUFFIX,vibmhetkcedookx.com
+DOMAIN-SUFFIX,vibrantmedia.com
 DOMAIN-SUFFIX,vibrantpin.pro
 DOMAIN-SUFFIX,vibrateapologiesshout.com
 DOMAIN-SUFFIX,vice-publishers-cdn.vice.com
