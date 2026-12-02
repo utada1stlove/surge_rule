@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Cryptocurrency/Cryptocurrency.list
 # name: cryptocurrency
-# fetched-at: 2026-12-01T10:54:08.560Z
+# fetched-at: 2026-12-02T17:27:23.447Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-01T10:54:10.252Z
-# deduped-against: diy+generated (325627 rules)
+# deduped-at: 2026-12-02T17:27:24.957Z
+# deduped-against: diy+generated (328032 rules)
 
 DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,aicoin.com

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:54:10.268Z",
+  "generated_at": "2026-12-02T17:27:24.968Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 325527,
-    "vendor": 298414,
+    "generated": 327932,
+    "vendor": 298412,
     "shadowed_generated": 147,
-    "shadowed_vendor": 179311,
-    "total_shadowed": 179458,
+    "shadowed_vendor": 178195,
+    "total_shadowed": 178342,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 113823,
-        "removed": 177351
+        "after": 114939,
+        "removed": 176235
       },
       "anthropic.list": {
         "before": 3,
@@ -139,8 +139,8 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3883,
-        "after": 3883,
+        "before": 3881,
+        "after": 3881,
         "removed": 0
       },
       "skk-domestic.list": {
@@ -1034,11 +1034,6 @@
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
     {
-      "rule": "DOMAIN-SUFFIX,00c6c88efd.e5ad8b54ee.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
       "rule": "DOMAIN-SUFFIX,00c8741ed3.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
@@ -1105,11 +1100,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,01counter.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,02228640b9.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
@@ -2135,6 +2125,11 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,1.bh5.com.cn",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,1.ccm-trk.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
@@ -3425,6 +3420,11 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,123p.insidetheiggles.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.insidetheloudhouse.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     }

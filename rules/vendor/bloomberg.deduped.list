@@ -1,7 +1,7 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Bloomberg/Bloomberg.list
 # name: bloomberg
-# fetched-at: 2026-12-01T10:54:08.356Z
+# fetched-at: 2026-12-02T17:27:23.217Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-01T10:54:10.252Z
-# deduped-against: diy+generated (325627 rules)
+# deduped-at: 2026-12-02T17:27:24.956Z
+# deduped-against: diy+generated (328032 rules)
 
