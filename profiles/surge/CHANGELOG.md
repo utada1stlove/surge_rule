@@ -4,6 +4,20 @@
 快照在 `profiles/surge/version 1/<version>.conf`。设备订阅 URL 由 manifest 的 `output`
 决定，升级和回滚都不需要改设备端 URL。
 
+## 1.3.12 (2026-12-03)
+
+- 移除 `CTM` 策略组：删除组定义，并清理 `Proxy`、`Domestic`、`Others` 等 23 个策略组里对它的引用，避免留下悬空成员。
+- `Japan` 组补充城市关键词：`tokyo`、`tyo`、`osaka`、`kyoto`、`nagoya`、`fukuoka`、`sapporo`、`yokohama`、`kobe` 与 `東京`、`东京`、`大阪`、`名古屋`、`福岡`、`福冈`、`札幌`，修复 `Tokyo` 这类不带 `JP` 或运营商标记的节点无法进组的问题。
+- 本轮只更新主 Profile；`surge-loc`、`templates/clash` 镜面与 `templates/substore` 片段尚未同步。
+
+## 1.3.11 (2026-10-27)
+
+- 修复 Rule Set 去重范围：`tools/dedup.mjs` 改为按每个 Profile 的实际加载顺序计算可达性，不再用该 Profile 未引用的 generated 清单删除 vendor 规则。
+- 主 Profile 增加 `rules/generated/category-ads-all.list` 作为广告清单的前置覆盖，保证 vendor 广告清单去重后仍保留完整匹配范围。
+- `Domestic` 组改为默认 `DIRECT`，并接管 `domestic-main`、`cn`、`skk-domestic`、`china-ip`、`google-cn` 等国内直连规则；切换 `Domestic` 可统一改变国内出口。
+- `Apple` 组默认改为 `DIRECT`，避免中国区 Apple 规则默认走代理。
+- 新增 `rules/custom/` 约定：按目标出口拆分自定义小清单，详见 `rules/custom/README.md`。
+
 ## 1.3.10 (2026-09-26)
 
 - `cn.list` 在生成时排除与 `category-finance` 重叠的域名，并改用去重后的本地 Sukka 国内及广告清单；金融规则恢复到广告规则之后，避免由前置直连或广告清单误分类。
