@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # name: apple-services
-# fetched-at: 2026-12-02T17:27:23.041Z
+# fetched-at: 2026-12-03T21:32:41.116Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-02T17:27:24.956Z
-# deduped-against: diy+generated (328032 rules)
+# deduped-at: 2026-12-03T21:32:42.811Z
+# deduped-against: diy+generated (328391 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,aaplimg.com

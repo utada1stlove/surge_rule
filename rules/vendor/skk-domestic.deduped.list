@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-02T17:27:22.884Z
+# fetched-at: 2026-12-03T21:32:40.701Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-02T17:27:24.966Z
-# deduped-against: diy+generated (328032 rules)
+# deduped-at: 2026-12-03T21:32:42.831Z
+# deduped-against: diy+generated (328391 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
@@ -13,6 +13,7 @@ DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
 DOMAIN,b23.tv
 DOMAIN,cdnstatic.tencentcs.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,comet.jianguoyun.com
 DOMAIN,config.ubnt.com
 DOMAIN,dl.ubnt.com
@@ -92,6 +93,7 @@ DOMAIN-SUFFIX,feelgood.cn
 DOMAIN-SUFFIX,feishu.cn
 DOMAIN-SUFFIX,flyme.cn
 DOMAIN-SUFFIX,gaokao.cn
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,gov.cn
 DOMAIN-SUFFIX,guancha.cn
 DOMAIN-SUFFIX,hemashare.cn
@@ -148,6 +150,7 @@ DOMAIN-SUFFIX,quark.cn
 DOMAIN-SUFFIX,realme.com
 DOMAIN-SUFFIX,rsproxy.cn
 DOMAIN-SUFFIX,sevencdn.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sina.cn
 DOMAIN-SUFFIX,sinaimg.cn

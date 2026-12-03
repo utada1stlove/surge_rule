@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:27:24.968Z",
+  "generated_at": "2026-12-03T21:32:42.834Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 327932,
-    "vendor": 298412,
+    "generated": 328291,
+    "vendor": 298416,
     "shadowed_generated": 147,
-    "shadowed_vendor": 178195,
-    "total_shadowed": 178342,
+    "shadowed_vendor": 178186,
+    "total_shadowed": 178333,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 114939,
-        "removed": 176235
+        "after": 114948,
+        "removed": 176226
       },
       "anthropic.list": {
         "before": 3,
@@ -139,13 +139,13 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3881,
-        "after": 3881,
+        "before": 3882,
+        "after": 3882,
         "removed": 0
       },
       "skk-domestic.list": {
-        "before": 876,
-        "after": 183,
+        "before": 879,
+        "after": 186,
         "removed": 693
       },
       "skk-reject.list": {
@@ -2774,11 +2774,6 @@
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
     {
-      "rule": "DOMAIN-SUFFIX,123juzi.net",
-      "shadowed_by": "rules/generated/cn.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
       "rule": "DOMAIN-SUFFIX,123lm.com",
       "shadowed_by": "rules/generated/cn.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
@@ -3425,6 +3420,11 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,123p.insidetheloudhouse.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.interheron.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     }

@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-02T17:27:22.789Z
+# fetched-at: 2026-12-03T21:32:40.503Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-02T17:27:24.934Z
-# deduped-against: diy+generated (328032 rules)
+# deduped-at: 2026-12-03T21:32:42.782Z
+# deduped-against: diy+generated (328391 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -17180,6 +17180,7 @@ DOMAIN-SUFFIX,123camquiz.com
 DOMAIN-SUFFIX,123counters.com
 DOMAIN-SUFFIX,123feb4327.com
 DOMAIN-SUFFIX,123juhd.com
+DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123movies.to
 DOMAIN-SUFFIX,123ppk.com
 DOMAIN-SUFFIX,123stat.com
@@ -22744,6 +22745,7 @@ DOMAIN-SUFFIX,affilimate.io
 DOMAIN-SUFFIX,affilio.ir
 DOMAIN-SUFFIX,affiliscout.com
 DOMAIN-SUFFIX,affilitec.com
+DOMAIN-SUFFIX,affilixxl.de
 DOMAIN-SUFFIX,affinitad.com
 DOMAIN-SUFFIX,affinitycycleablaze.com
 DOMAIN-SUFFIX,affirmagriculturalcontents.com
@@ -32957,13 +32959,20 @@ DOMAIN-SUFFIX,cdn1.res.nx5.com
 DOMAIN-SUFFIX,cdn1.res.uzham.com
 DOMAIN-SUFFIX,cdn1.skrill.com
 DOMAIN-SUFFIX,cdn1.tvzhe.com
+DOMAIN-SUFFIX,cdn12359286.ahacdn.me
 DOMAIN-SUFFIX,cdn1cloudflare.xyz
 DOMAIN-SUFFIX,cdn2-1.net
 DOMAIN-SUFFIX,cdn2.moji002.com
+DOMAIN-SUFFIX,cdn22904910.ahacdn.me
+DOMAIN-SUFFIX,cdn26121759.ahacdn.me
+DOMAIN-SUFFIX,cdn28786515.ahacdn.me
 DOMAIN-SUFFIX,cdn3reference.com
+DOMAIN-SUFFIX,cdn44221613.ahacdn.me
 DOMAIN-SUFFIX,cdn5.nextinpact.com
+DOMAIN-SUFFIX,cdn54405831.ahacdn.me
 DOMAIN-SUFFIX,cdn7.baunetz.de
 DOMAIN-SUFFIX,cdn7.space
+DOMAIN-SUFFIX,cdn83753766.ahacdn.me
 DOMAIN-SUFFIX,cdnako.com
 DOMAIN-SUFFIX,cdnativepush.com
 DOMAIN-SUFFIX,cdnaz.win

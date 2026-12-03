@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-02T17:27:21.482Z
+# fetched-at: 2026-12-03T21:32:39.501Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-02T17:27:24.967Z
-# deduped-against: diy+generated (328032 rules)
+# deduped-at: 2026-12-03T21:32:42.831Z
+# deduped-against: diy+generated (328391 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aedns.weixin.qq.com
