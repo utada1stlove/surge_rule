@@ -4,6 +4,12 @@
 快照在 `profiles/surge/version 1/<version>.conf`。设备订阅 URL 由 manifest 的 `output`
 决定，升级和回滚都不需要改设备端 URL。
 
+## 1.3.13 (2026-12-03)
+
+- 区域策略组改用 `[^a-z]` 作为边界，并加入 IATA 机场码：`HKG` 这类三字码、`Hong Kong` 带空格写法、`HKG|01`、emoji 紧贴写法此前都不进组；同时修掉 `sg` 无边界导致的误伤。
+- `HongKong` 新增 `hkg`、`hong kong`；`Singapore` 新增 `sgp`、`sin`、`xsp`、`changi`；`Japan` 新增 `jpn`、`nrt`、`hnd`、`kix`、`itm`、`ngo`、`fuk`、`cts`、`oka`、`sdj`、`hij`、`okj`、`osa`；`United States` 新增 `sfo`、`sjc`、`sea`、`jfk`、`ewr`、`ord`、`dfw`、`atl`、`mia`、`iad`、`bos`、`las`、`phx`、`hnl`、`den`、`pdx`、`aus`、`san`、`slc`、`msp`、`dtw`、`phl`、`clt`、`bna`；`TaiWan Nodes` 新增 `twn`、`tpe`、`tsa`、`khh`。
+- `Smart` / `Smart-Unlimited` 的 `policy-priority` 仍按旧的 `HK`、`JP`、`SG` 等词匹配，机场码节点暂时拿不到区域倍率，留待倍率整体重设计时统一处理。
+
 ## 1.3.12 (2026-12-03)
 
 - 移除 `CTM` 策略组：删除组定义，并清理 `Proxy`、`Domestic`、`Others` 等 23 个策略组里对它的引用，避免留下悬空成员。
