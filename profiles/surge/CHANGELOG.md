@@ -4,6 +4,12 @@
 快照在 `profiles/surge/version 1/<version>.conf`。设备订阅 URL 由 manifest 的 `output`
 决定，升级和回滚都不需要改设备端 URL。
 
+## 1.3.14 (2026-12-03)
+
+- `Smart`、`Smart-Unlimited`、`Smart-US` 的 `policy-priority` 从 74 / 43 / 10 条手工枚举规则重写为三条：名字里带 `TX` 的 `0.3`，带 ISP/运营商关键词的 `0.4`，带机场三字码的 `0.5`，其余走 Surge 默认 `1.0`。数值越小越优先，三条按 `0.3` → `0.4` → `0.5` 排列，同时命中时取最小的那个。
+- ISP 关键词沿用 `HomeProxy` 的运营商清单（`HKBN`、`HKT`、`PCCW`、`Softbank`、`NTT`、`Singtel` 等 41 个），机场码沿用地区组已加入的 IATA 三字码（`HKG`、`NRT`、`SFO`、`LAX` 等 46 个）；两者都以 `[^A-Za-z]` 作边界，`Sinopec`、`Seattle`、`AWS` 这类词不会误命中。
+- 放弃「地区 × 协议档 × IPv6」的乘法枚举：Surge 的 `policy-priority` 首条匹配生效且不能相乘，手工维护枚举组合的成本远大于收益。
+
 ## 1.3.13 (2026-12-03)
 
 - 区域策略组改用 `[^a-z]` 作为边界，并加入 IATA 机场码：`HKG` 这类三字码、`Hong Kong` 带空格写法、`HKG|01`、emoji 紧贴写法此前都不进组；同时修掉 `sg` 无边界导致的误伤。
