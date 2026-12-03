@@ -1,50 +1,42 @@
 # Surge 主配置 Smart 权重
 
-本文档对应当前活动入口 [profiles/surge/surge.conf](surge.conf)，当前版本为 `1.3.11`；权重来源是该入口 `[Proxy Group]` 中 `Smart`、`Smart-Unlimited` 和 `Smart-US` 的实际 `policy-priority`。版本历史见 [CHANGELOG.md](CHANGELOG.md)，节点命名约定见 [docs/operations/surge-smart-node-naming.md](../../docs/operations/surge-smart-node-naming.md)。
+本文档对应当前活动入口 [profiles/surge/surge.conf](surge.conf)，当前版本为 `1.3.14`；权重来源是该入口 `[Proxy Group]` 段中 `Smart`、`Smart-Unlimited`、`Smart-US` 的实际 `policy-priority`。版本历史见 [CHANGELOG.md](CHANGELOG.md)，完整的命名约定与关键词清单见 [docs/operations/surge-smart-node-naming.md](../../docs/operations/surge-smart-node-naming.md)。
 
-## 首条匹配
+## 三条规则
 
-Surge 的 `policy-priority` 按从左到右的首条匹配规则选择倍率，不会把多个规则的倍率自动相乘。因此配置中已经将区域与节点类型的组合预先写成最终权重；同一节点名应使用 `-`、`_`、空格、`=` 或方括号分隔标签。规则使用显式大小写字符类，不使用 `(?i)`、负向前瞻或非捕获组。
+1.3.14 起不再枚举「区域 × 档位 × IPv6」的组合，`Smart` 一组三行统一为：
 
-## Smart
+```text
+policy-priority="TX:0.3;<ISP 关键词>:0.4;<机场三字码>:0.5"
+```
 
-| 权重 | 命中标签 | 说明 |
-| ---: | --- | --- |
-| `0.65` | `VOL`、HS 类节点 | 流量较贵的主力线路 |
-| `0.85` | `TX`、`CTM-SS` | TX 优先线路 |
-| `0.95` | 普通美国节点 | 不含 `HY2` 的美国节点 |
-| `1.25` | `BOOM`、`AWS`、`CFT` | 大流量备用线路 |
-| `1.35` | `HY2` | 其他 HY2 节点 |
-
-区域组合会覆盖基础档位，例如 `CTM [TX]` 为 `2.125`，`HK [VOL]` 为 `1.625`，`Singapore [VOL]` 为 `0.325`。`TX` 组合优先于 VOL/HS 组合。
-
-## Smart-Unlimited
+Surge 的 `policy-priority` 按从左到右首条匹配，且数值越小越优先，所以同时命中时取最小的那个，不存在相乘。未命中的节点权重为 `1.0`，只按延迟与稳定性择优。
 
 | 权重 | 命中标签 | 说明 |
 | ---: | --- | --- |
-| `0.8` | `TX`、`CTM-SS` | 大流量 TX 主力 |
-| `1.1` | `AWS`、`CFT` | AWS/CFT 中间档 |
-| `1.4` | 日本 `HY2` | 日本 HY2 备用 |
+| `0.3` | `TX` | 腾讯线路，稳定且流量基本不限，默认首选 |
+| `0.4` | ISP / 运营商关键词（`HKBN`、`HKT`、`NTT`、`Softbank`、`Singtel` 等 41 个） | 运营商自家线路 |
+| `0.5` | 机场三字码（`HKG`、`NRT`、`SFO`、`LAX` 等 46 个） | 只用于定位，不代表线路质量 |
+| `1.0` | 以上都不命中 | 纯延迟择优 |
 
-组合示例：`CTM [TX]` 为 `2.0`，`Singapore [AWS]` 为 `0.55`，`TX-Singtel` 为 `0.4`。这些数值直接来自当前入口配置，不是对 `Smart` 权重的继承。
+关键词前后必须是非英文字母（`-`、`_`、空格、`|`、`.`、数字、emoji 均可），所以 `HKG-01` 命中而 `HKGX`、`LATX-01` 不命中。配置使用显式大小写字符类，不使用 `(?i)`、负向前瞻或非捕获组，正则中也不能出现 `:`。
 
-## Smart-US
+## 三个组的候选池不同
 
-该组通过 `policy-regex-filter` 只保留 `LAX` 节点，当前优先级为：
-
-| 权重 | 命中标签 | 说明 |
-| ---: | --- | --- |
-| `0.7` | `EB`，不含 `HY2` | EB Snell |
-| `1.0` | `EB` + `HY2` | EB HY2 |
-| `1.1` | 普通美国节点，不含 `HY2` | 美国普通线路 |
-| `1.3` | `CN2` + `HY2` | 电信优先线路 |
-| `1.5` | `HY2` | 其他 HY2 |
-
-示例：`LAX-EB` 为 `0.7`，`LAX [EB] [HY2]` 为 `1.0`，`LAX [CN2] [HY2]` 为 `1.3`，`LAX-Pro` 为 `1.1`。
+| 组 | 候选池 | 实际效果 |
+| --- | --- | --- |
+| `Smart` | `All Nodes` | 三条规则都生效 |
+| `Smart-Unlimited` | `TX`、`AWS`、`CFT`、`JP.*HY2` | 基本只有 `TX` 吃到 `0.3` |
+| `Smart-US` | `LAX` | 候选名全带 `LAX`，全部落在 `0.5`，退化为纯延迟择优 |
 
 ## 维护边界
 
-所有业务出口均直接提供完整的一级节点组候选；`Proxy` 仍保留为节点组聚合页，`All Nodes`
-仅作为订阅入口和筛选组的内部来源，不直接作为业务出口选项。
+所有业务出口均直接提供完整的一级节点组候选；`Proxy` 仍保留为节点组聚合页，`All Nodes` 仅作为订阅入口和筛选组的内部来源，不直接作为业务出口选项。
 
-本文档以 `1.3.11` 活动入口和同版本快照为准；新增节点标签时，先确认它是否能被现有正则命中，再同时更新入口、快照、CHANGELOG 和本说明。不要修改既有 Smart 算法来“简化”文档中的权重；组合规则必须继续放在对应通用规则之前。
+## 改权重的方式
+
+1. 改 `surge.conf` 里那三行的 `policy-priority`（三行保持一致，除非某组确实需要不同规则）；
+2. 跑 `python3 tools/lint_surge_profiles.py` 与 `python3 tools/check-profile-versions.py`；
+3. 升 `@version`、生成同版本快照、补 `CHANGELOG.md`，并同步更新本文与 `docs/operations/surge-smart-node-naming.md`。
+
+不要把区域或协议档重新塞回权重里枚举一遍——那正是 1.3.14 之前 74 条规则失控的原因。

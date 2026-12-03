@@ -1,143 +1,143 @@
 # Surge Smart 节点命名与权重对照
 
-当前版本：`1.2.1`。
+当前版本：`2.0.0`（2026-12-03 重写，对应 `profiles/surge` 1.3.14）。
 
-这份文档只记录“节点显示名”和 `policy-priority` 权重之间的对应关系。当前不做 Sub-Store 自动补协议标签，所以 Surge 只能根据节点名字里的关键词判断权重。
+这份文档描述「节点显示名」如何影响 `Smart`、`Smart-Unlimited`、`Smart-US` 三个策略组的选路权重。权威定义永远是 [profiles/surge/surge.conf](../../profiles/surge/surge.conf) 的 `[Proxy Group]` 段；本文只做说明，不参与渲染。
 
-真实规则在 [profiles/surge/surge.conf](../../profiles/surge/surge.conf) 的 `[Proxy Group]` 段里，重点是这三行：
+## 1.3.14 为什么重写
 
-- `Smart`
-- `Smart-Unlimited`（1.1.5 前叫 `Smart-TX-CFT`）
-- `Smart-US`
+1.3.13 及以前，权重是「基础档 × 区域倍率 × IPv6」的乘积，并且全部事先枚举成组合写死在 `policy-priority` 里：`Smart` 74 条、`Smart-Unlimited` 43 条、`Smart-US` 10 条。这套写法的三个硬伤：
 
-## 通用命名规则
+1. Surge 的 `policy-priority` 是 `正则:数值` 的平铺列表，**首条匹配生效，不能相乘、不能取变量**。所谓「倍率」其实是手工算好的常数，改一个数要重算一整片。
+2. 只有被枚举到的组合才生效。节点名里没有档位词的 `HKG-01`、`NRT-02` 拿不到任何区域倍率，`LAX`、`SJC` 这类机场码也从未被枚举过。
+3. 节点名一变（换机场、换标签、加 emoji），枚举表就和现实脱节，而且没有任何机制会发现这种脱节。
 
-1. 关键词尽量独立出现，前后使用 `-`、`_`、空格、`=`、`[` 或 `]`。  
-   例如 `TX-Singtel`、`LacusClyne [TX] [ss]` 稳，`TXSingtel` 可能不稳。
-2. 匹配兼容大小写。`tx`、`TX`、`Tx` 都可以；实现使用显式大小写字符类，不在
-   `policy-priority` 里写 `(?i)`、负向前瞻等复杂构造，否则 Surge 可能把整条策略组判为无效。
-3. `HY2` 节点名字里必须带 `HY2`，否则 `Smart` 和 `Smart-US` 无法把它当成 HY2。
-4. 美国组里 `EB`、`CN2` 必须写在名字里，否则无法区分联通/移动优先和电信优先。
-5. `aws`、`cft` 是 AWS/CFT 大流量低权重分支，不要让主力 HS/VOL 节点误带这些词。
-6. `[TX]` 标签会优先于 `[vol]`，因此 `CTM [TX] [ss]` 会先走 TX 基准，再应用 CTM 区域倍率。
-7. 标签式命名使用方括号，例如 `CTM [vol] [ss]`、`HKBN [vol] [snell]`、`LacusClyne [TX] [ss]`。
+1.3.14 起改成三条规则，不再有乘法，也不再枚举组合。
 
-## Smart：全体节点竞技场
-
-在 Surge Smart 中，数值越小越优先。表格已按优先级排列：
-
-| 档位 | 权重 | 命中关键词 | 说明 |
-|---|---:|---|---|
-| VOL/HS 主力 | `0.65` | `VOL`、`CTM`、`HK`、`JP`、`HKBN`、`SINGTEL`、`SINGAPORE`、`MISAKA`、`AKARI` | 适合流量贵的 HS/VOL 服务器，优先于 TX |
-| TX | `0.85` | `TX`、`CTM-SS` | TX 第二优先 |
-| 美国普通/Snell | `0.95` | `US`、`USA`、`LAX`、`LOS ANGELES`、`美国`、`AT&T`、`VERIZON`、`COMCAST`、`XFINITY` 等，且不带 `HY2` | 美国 Snell 或普通美国节点备用 |
-| AWS/CFT/Boom | `1.25` | `BOOM`、`AWS`、`CFT` | 适合备用或特定业务 |
-| HY2 | `1.35` | `HY2` | 排在最后 |
-
-注意：`VOL/HS` 分支会排除 `TX`、`BOOM`、`AWS`、`CFT`、`HY2`、`CTM-SS`。  
-所以 `TX-Misaka-Singapore` 会走 TX `0.85`，不会走 HS/VOL `0.65`。
-
-## 区域倍率
-
-`Smart` 和 `Smart-Unlimited` 会先确定基础权重，再乘以节点名中的区域倍率。
-Surge 的 `policy-priority` 是首条匹配生效，所以配置里已经写好组合规则：
-
-| 区域 | 倍率 | 命中关键词 |
-|---|---:|---|
-| CTM | `x2.5` | `CTM` |
-| HK | `x2.5` | `HK`、`HKBN`、`HongKong`、`Hong Kong` |
-| SG | `x0.5` | `SG`、`Singapore`、`Singtel` |
-
-常用组合示例：
-
-| 节点名 | 基础权重 | 最终权重 |
-|---|---:|---:|
-| `CTM [TX] [ss]` | `0.85` | `2.125` |
-| `CTM [vol] [ss]` | `0.65` | `1.625` |
-| `HK [vol] [snell]` | `0.65` | `1.625` |
-| `Singapore [aws] [cft]` | `1.25` | `0.625` |
-| `Singapore [vol] [ss]` | `0.65` | `0.325` |
-
-在 `Smart-Unlimited` 里，`CTM [TX]` 为 `0.8 x 2.5 = 2.0`，
-`Singapore [aws] [cft]` 为 `1.1 x 0.5 = 0.55`，`TX-Singtel` 为 `0.8 x 0.5 = 0.4`。
-
-## Smart-Unlimited：流量不贵优先
-
-| 档位 | 权重 | 命中关键词 | 说明 |
-|---|---:|---|---|
-| TX | `0.8` | `TX`、`CTM-SS` | TX 质量稳定、流量无限，优先 |
-| AWS/CFT | `1.1` | `AWS`、`CFT` | 中间档 |
-| 日本 HY2 | `1.4` | `JP`/`JAPAN`/`日本` + `HY2` | 最后档 |
-
-适合这个组的节点名示例：
+## 现在的三条规则
 
 ```text
-TX-Singtel
-TX-CTM-SS
-CTM-SS
-Singapore [aws] [cft]
-JP [hy2]
+policy-priority="TX:0.3;<ISP 关键词>:0.4;<机场三字码>:0.5"
 ```
 
-## Smart-US：美国 IP，流量不贵优先
+三个组共用同一条。Surge 里**数值越小越优先**，且**首条匹配生效**，所以同时命中多条时自然取最小的那个，不需要相乘。
 
-| 档位 | 权重 | 命中关键词 | 说明 |
-|---|---:|---|---|
-| EB Snell | `0.7` | `EB`，且不带 `HY2` | 联通/移动优先线路 |
-| EB HY2 | `1.0` | `EB` + `HY2` | EB 线路里的 HY2 备用 |
-| 其他美国节点 | `1.1` | `US`、`USA`、`LAX`、`LOS ANGELES`、`美国`、美国家宽关键词，且不带 `HY2` | 普通美国节点 |
-| CN2 HY2 | `1.3` | `CN2` + `HY2` | 电信优先线路 |
-| 其他 HY2 | `1.5` | `HY2` | 最低权重 |
+| 顺序 | 数值 | 命中条件 | 举例 |
+| ---: | ---: | --- | --- |
+| 1 | `0.3` | 名字里出现独立的 `TX` | `TX-01`、`LacusClyne [TX] [ss]`、`HKG-TX` |
+| 2 | `0.4` | 名字里出现 ISP / 运营商关键词 | `HKBN-01`、`HKT [hy2]`、`Vultr Softbank`、`NTT-01` |
+| 3 | `0.5` | 名字里出现机场三字码 | `HKG-01 [VOL]`、`SFO-02`、`LAX-01 [CN2]` |
+| — | `1.0` | 以上都没命中 | `Tokyo 01`、`AWS-01`、`HK-02`、`Seattle DMIT` |
 
-适合这个组的节点名示例：
+`TX` 排第一是因为腾讯线路稳定、流量基本不限，适合当默认出口；ISP 关键词排第二，因为运营商自家线路（家宽、专线）通常比转售线路稳；机场码排第三，只用来识别「这是哪里」，不代表线路质量。
+
+## 关键词清单
+
+### ISP / 运营商（41 个）
+
+沿用 `HomeProxy` 组里已有的运营商清单，两边保持一致：
 
 ```text
-LAX-EB
-LAX-Pro
-LAX [eb] [hy2]
-LAX [cn2] [hy2]
+hkbn  hkt  pccw  netvigator  wtt  icable  smartone  hgc  cmhk
+hinet  chunghwa  seednet  fetnet  fareastone  twmbroadband
+softbank  docomo  nuro  iij  biglobe  plala  rakuten  ocn
+singtel  starhub  myrepublic  viewqwest
+verizon  comcast  xfinity  spectrum  charter  frontier  centurylink  optimum  tmobile  att
+cht  ntt  cox  m1
 ```
 
-## 推荐改名模板
+### 机场三字码（46 个）
 
-如果你准备手工改节点名，可以按这个模板来：
+与地区策略组里用的码保持一致：
 
 ```text
-CTM [vol] [ss]
-CTM [vol] [snell]
-HKBN [vol] [ss]
-HK [vol] [snell]
-JP [vol] [snell]
-SINGAPORE [vol] [snell]
-Singapore [vol] [ss]
-HongKong [vol] [ss]
+香港    hkg
+新加坡  sgp  sin  xsp
+日本    jpn  nrt  hnd  kix  itm  ngo  fuk  cts  oka  sdj  hij  okj  osa
+美国    lax  sfo  sjc  sea  jfk  ewr  ord  dfw  atl  mia  iad  bos  las
+        phx  hnl  den  pdx  aus  san  slc  msp  dtw  phl  clt  bna
+台湾    twn  tpe  tsa  khh
+```
 
-LacusClyne [TX] [ss]
-Aerith [TX] [ss]
+`jpn`、`twn` 是地区码而不是机场码，保留它们是为了和地区组的关键词一致。
+
+## 匹配细节
+
+- **边界**：两条规则都用 `(^|[^A-Za-z])` 和 `([^A-Za-z]|$)` 包住关键词。也就是说，关键词前后只要不是英文字母就算命中——`-`、`_`、空格、`|`、`.`、数字、emoji 都算分隔符。
+  因此 `HKG-01`、`🇭🇰HKG-03`、`HKG|01`、`SFO.02` 都能命中，而 `HKGX`、`LATX-01`、`Sinopec`、`Seattle`、`TXT-02` 不会。
+- **大小写**：全部用 `[Hh][Kk][Bb][Nn]` 这种显式字符类实现，不用 `(?i)`。
+- **不能用复杂构造**：正则可以包含 `|`、`()`、`^`、`$`、`[]`，但不能含 `:`，也不能含 `(?`（负向前瞻、非捕获组都会让 lint 报错，Surge 也可能把整条策略组判为无效）。
+- **两字母不算机场码**：`HK-02`、`JP-01` 这类只有地区缩写的名字落在 `1.0`，只有三字码才算。想让它们也加权，就把词加进清单，而不是放宽边界。
+
+## 三个组各自的候选池
+
+三条规则相同，但每个组的 `policy-regex-filter` 不同，所以实际效果不同：
+
+| 组 | 候选池 | 实际效果 |
+| --- | --- | --- |
+| `Smart` | `include-other-group=All Nodes` | 三条规则都生效，区分度最大 |
+| `Smart-Unlimited` | 只留 `TX`/`AWS`/`CFT`/`JP.*HY2` | 基本只有 `TX` 会吃到 `0.3`，其余名字不含 ISP/机场码，落在 `1.0` |
+| `Smart-US` | 只留 `LAX` | 候选节点名全都带 `LAX`，于是**全部落在 `0.5`**，等于没有区分度，退化为纯延迟择优 |
+
+`Smart-US` 这一条是已知取舍：如果希望美国组内部也有层次（例如 `EB` 优先于普通节点），就得给它单独加规则，而不是指望机场码。
+
+## 怎么验证某个节点名的权重
+
+直接从入口配置里读出规则并试算，不用进 Surge：
+
+```bash
+python3 - <<'PY'
+import re
+conf = open("profiles/surge/surge.conf", encoding="utf-8").read()
+line = next(l for l in conf.splitlines() if l.startswith("Smart ="))
+rules = re.search(r'policy-priority="([^"]*)"', line).group(1).split(";")
+pairs = [(r.rsplit(":", 1)[0], float(r.rsplit(":", 1)[1])) for r in rules]
+for name in ["TX-01", "HKBN-01", "HKG-01 [VOL]", "SFO-02 [TX]", "Tokyo 01"]:
+    hit = next((f for p, f in pairs if re.search(p, name, re.I)), 1.0)
+    print(f"{name:16} -> {hit}")
+PY
+```
+
+输出应该是 `0.3`、`0.4`、`0.5`、`0.3`、`1.0`。其中 `re.I` 只是模拟配置里的大小写字符类。
+
+## 维护方式
+
+1. 想调整优先级：改 `profiles/surge/surge.conf` 里那三行的 `policy-priority`（三行要一致，除非某组确实需要不同规则）。
+2. 想增减关键词：直接改对应规则里的 `|` 列表，注意保持 `[Aa]` 式大小写写法，不要引入 `:` 或 `(?`。
+3. 改完跑 `python3 tools/lint_surge_profiles.py`（会检查每对 `regex:factor` 的合法性）和 `python3 tools/check-profile-versions.py`。
+4. 发布要升 `@version`、生成快照、更新 `CHANGELOG.md`，见 [Profile 版本化](profile-versioning.md)。
+5. 本文件与 `profiles/surge/README.md` 同步更新，避免两份说明再次分叉。
+
+## 命名模板
+
+地区已经不再产生权重，命名只需要覆盖「线路类型」和「位置」两件事：
+
+```text
+# 0.3 —— TX 线路，优先
 Singtel [TX] [snell]
-CTM-SS [TX] [ss]
+LacusClyne [TX] [ss]
+HKG-TX
 
-Singapore [aws] [cft]
+# 0.4 —— 运营商线路
+HKBN [vol] [ss]
+HKT [hy2]
+NTT-01
+Vultr Softbank
 
-LAX [eb] [snell]
-LAX [pro] [snell]
-JP [hy2]
-LAX [eb] [hy2]
-LAX [cn2] [hy2]
+# 0.5 —— 机场码定位
+HKG-01 [VOL]
+SFO-02 [CN2]
+LAX-01
+
+# 1.0 —— 认不出来，纯按延迟
+Tokyo 01
+AWS-01
+AnyTLS
 ```
 
-## 不命中权重的节点
+## 已知取舍
 
-别人的中立节点，例如 `AnyTLS` 这类名字，如果不含上面的关键词，就不会命中特定权重分支。它们仍然可以参与普通测速，只是不加偏好也不歧视。
-
-## 以后怎么维护
-
-如果节点以后改名：
-
-1. 先看这份文档确认关键词；
-2. 去 Sub-Store 改节点显示名；
-3. 如果新名字无法命中权重，再回来改 `profiles/surge/surge.conf` 里的 `policy-priority`；
-4. 改 Profile 需要升版本并生成快照，见 [Profile 版本化](profile-versioning.md)。
-
-`policy-priority` 的正则本身不能包含 `:`，也不要使用 `(?i)`、负向前瞻或非捕获组等复杂构造；
-当前配置只使用普通字符类和 `|`，并用显式字符类处理大小写。
+- **地区不再参与权重**。`HK`、`JP`、`SG` 这些两字母地区缩写不再有特殊含义；想要区域偏好，请用机场码或 ISP 关键词表达。
+- **协议档不再参与权重**。`VOL`、`HY2`、`AWS`、`CFT`、`EB`、`CN2` 都不再改变数值，只有 `TX` 例外。
+- **没有 IPv6 分支**。1.3.13 里那套 `V6 ×0.8` 的组合规则全部移除。
+- **不命中的节点不加偏好也不歧视**，仍然参与测速，只是权重为 `1.0`。
