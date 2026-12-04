@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:32:42.834Z",
+  "generated_at": "2026-12-04T11:03:00.218Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 328291,
-    "vendor": 298416,
+    "generated": 328662,
+    "vendor": 298414,
     "shadowed_generated": 147,
-    "shadowed_vendor": 178186,
-    "total_shadowed": 178333,
+    "shadowed_vendor": 178184,
+    "total_shadowed": 178331,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 114948,
-        "removed": 176226
+        "after": 114950,
+        "removed": 176224
       },
       "anthropic.list": {
         "before": 3,
@@ -149,8 +149,8 @@
         "removed": 693
       },
       "skk-reject.list": {
-        "before": 373,
-        "after": 354,
+        "before": 371,
+        "after": 352,
         "removed": 19
       },
       "spotify.list": {

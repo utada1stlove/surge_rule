@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PayPal/PayPal.list
 # name: paypal
-# fetched-at: 2026-12-03T21:32:38.925Z
+# fetched-at: 2026-12-04T11:02:56.773Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-03T21:32:42.822Z
-# deduped-against: diy+generated (328391 rules)
+# deduped-at: 2026-12-04T11:03:00.213Z
+# deduped-against: diy+generated (328762 rules)
 
 DOMAIN-KEYWORD,paypal
 DOMAIN-SUFFIX,paypal-mktg.com

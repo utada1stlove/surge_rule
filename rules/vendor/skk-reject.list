@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-03T21:32:39.501Z
+# fetched-at: 2026-12-04T11:02:57.354Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -68,7 +68,6 @@ DOMAIN,resolver.mi.xiaomi.com
 DOMAIN,resolver.msg.xiaomi.net
 DOMAIN,serveraddr.service.kugou.com
 DOMAIN,stun.smartgslb.com
-DOMAIN,tp2p.kg.qq.com
 DOMAIN,ttnet-dig.feishu.cn
 DOMAIN,ttnet-dig.larksuite.com
 DOMAIN,ttnet-doh.feishu.cn
@@ -288,7 +287,6 @@ DOMAIN-SUFFIX,notifysrv.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,openx.net
 DOMAIN-SUFFIX,optmd.com
-DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,pgi.com
 DOMAIN-SUFFIX,proxy-review.com
 DOMAIN-SUFFIX,proxyway.com

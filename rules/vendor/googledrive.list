@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleDrive/GoogleDrive.list
 # name: googledrive
-# fetched-at: 2026-12-03T21:32:41.547Z
+# fetched-at: 2026-12-04T11:02:59.098Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,www.googleapis.com
