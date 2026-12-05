@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list
 # name: github
-# fetched-at: 2026-12-04T11:02:55.900Z
+# fetched-at: 2026-12-05T03:38:17.402Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-04T11:03:00.211Z
-# deduped-against: diy+generated (328762 rules)
+# deduped-at: 2026-12-05T03:38:20.871Z
+# deduped-against: diy+generated (328502 rules)
 
 DOMAIN-KEYWORD,github
 DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
