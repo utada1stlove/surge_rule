@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-05T03:38:19.067Z
+# fetched-at: 2026-12-06T03:14:55.665Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-05T03:38:20.839Z
-# deduped-against: diy+generated (328502 rules)
+# deduped-at: 2026-12-06T03:14:56.908Z
+# deduped-against: diy+generated (328848 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -34483,7 +34483,6 @@ DOMAIN-SUFFIX,clickconversion.net
 DOMAIN-SUFFIX,clickcount.cnool.net
 DOMAIN-SUFFIX,clickcount.pw
 DOMAIN-SUFFIX,clicked.ebates.com
-DOMAIN-SUFFIX,clickedyclick.com
 DOMAIN-SUFFIX,clickercollections.com
 DOMAIN-SUFFIX,clickeye.cn
 DOMAIN-SUFFIX,clickferret.com
@@ -39470,6 +39469,7 @@ DOMAIN-SUFFIX,di.ifolor.lu
 DOMAIN-SUFFIX,di.ifolor.net
 DOMAIN-SUFFIX,di.ifolor.nl
 DOMAIN-SUFFIX,di.ifolor.se
+DOMAIN-SUFFIX,di.insplanet.com
 DOMAIN-SUFFIX,di.spreadmorelove.ch
 DOMAIN-SUFFIX,di5c.com
 DOMAIN-SUFFIX,di7stero.com
@@ -45321,6 +45321,7 @@ DOMAIN-SUFFIX,extentsunfumed.cfd
 DOMAIN-SUFFIX,exterminateantique.com
 DOMAIN-SUFFIX,exterminatearch.com
 DOMAIN-SUFFIX,exterminatestreet.com
+DOMAIN-SUFFIX,extern.prisjakt.nu
 DOMAIN-SUFFIX,external.techopian.com
 DOMAIN-SUFFIX,externalmedia.ru
 DOMAIN-SUFFIX,externalwidelycompany.com
@@ -46269,6 +46270,7 @@ DOMAIN-SUFFIX,feebooweegred.net
 DOMAIN-SUFFIX,feechewhoogou.net
 DOMAIN-SUFFIX,feechnyfafdgq.online
 DOMAIN-SUFFIX,feechoojaigeep.net
+DOMAIN-SUFFIX,feed.aservice.tools
 DOMAIN-SUFFIX,feed.baidu.com
 DOMAIN-SUFFIX,feed5baby.com
 DOMAIN-SUFFIX,feed5mown.com
@@ -57251,6 +57253,7 @@ DOMAIN-SUFFIX,img.911787.com
 DOMAIN-SUFFIX,img.9duw.com
 DOMAIN-SUFFIX,img.adnyg.com.w.kunlungr.com
 DOMAIN-SUFFIX,img.alimama.cn
+DOMAIN-SUFFIX,img.ascontentcloud.com
 DOMAIN-SUFFIX,img.auction-ads.wpscdn.cn
 DOMAIN-SUFFIX,img.cxxyft.com
 DOMAIN-SUFFIX,img.dawenxue.org
@@ -84571,6 +84574,7 @@ DOMAIN-SUFFIX,pxjopviuyw.net
 DOMAIN-SUFFIX,pxjzwbzctenyf.website
 DOMAIN-SUFFIX,pxksnymto.ru
 DOMAIN-SUFFIX,pxkxvpermnaxe.store
+DOMAIN-SUFFIX,pxl.host
 DOMAIN-SUFFIX,pxl2015x1.com
 DOMAIN-SUFFIX,pxlad.io
 DOMAIN-SUFFIX,pxlstat.com
@@ -97989,6 +97993,7 @@ DOMAIN-SUFFIX,takeoutbeflumsemmit.cfd
 DOMAIN-SUFFIX,takeoverpushy.com
 DOMAIN-SUFFIX,takepalpablenuisance.com
 DOMAIN-SUFFIX,takestruggle.com
+DOMAIN-SUFFIX,takethatad.com
 DOMAIN-SUFFIX,takeyouforward.co
 DOMAIN-SUFFIX,takidd.site
 DOMAIN-SUFFIX,takingbackjuly.com
@@ -100389,6 +100394,7 @@ DOMAIN-SUFFIX,toolbar.msn.com
 DOMAIN-SUFFIX,toolersubfix.cyou
 DOMAIN-SUFFIX,toolkitpondage.cfd
 DOMAIN-SUFFIX,tools.3g.qq.com
+DOMAIN-SUFFIX,tools.ascontentcloud.com
 DOMAIN-SUFFIX,tools.erdev2.eulerian.io
 DOMAIN-SUFFIX,toolsthwartgrim.com
 DOMAIN-SUFFIX,toolsyjejune.com
@@ -110110,6 +110116,7 @@ DOMAIN-SUFFIX,www.52data-venture.com
 DOMAIN-SUFFIX,www.a.tbadni.com
 DOMAIN-SUFFIX,www.ad.ehello.jp
 DOMAIN-SUFFIX,www.agile-company-247.com
+DOMAIN-SUFFIX,www.aservice.tools
 DOMAIN-SUFFIX,www.avple.video
 DOMAIN-SUFFIX,www.be
 DOMAIN-SUFFIX,www.ciscenje.net.jumia.com.ng
