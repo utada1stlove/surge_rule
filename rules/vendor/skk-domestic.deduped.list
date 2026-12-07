@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-06T03:14:55.793Z
+# fetched-at: 2026-12-07T03:28:45.651Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-06T03:14:56.938Z
-# deduped-against: diy+generated (328848 rules)
+# deduped-at: 2026-12-07T03:28:47.370Z
+# deduped-against: diy+generated (329215 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv

@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/google-cn.txt
 # name: google-cn
-# fetched-at: 2026-12-06T03:14:56.066Z
+# fetched-at: 2026-12-07T03:28:46.338Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-06T03:14:56.932Z
-# deduped-against: diy+generated (328848 rules)
+# deduped-at: 2026-12-07T03:28:47.362Z
+# deduped-against: diy+generated (329215 rules)
 
 DOMAIN-SUFFIX,avail.googleflights.net
 DOMAIN-SUFFIX,beacons.gcp.gvt2.com
