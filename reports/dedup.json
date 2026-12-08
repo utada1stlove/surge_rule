@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:28:47.374Z",
+  "generated_at": "2026-12-08T07:40:59.375Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 329115,
-    "vendor": 298413,
+    "generated": 328776,
+    "vendor": 298416,
     "shadowed_generated": 147,
-    "shadowed_vendor": 177646,
-    "total_shadowed": 177793,
+    "shadowed_vendor": 177627,
+    "total_shadowed": 177774,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 115488,
-        "removed": 175686
+        "after": 115507,
+        "removed": 175667
       },
       "anthropic.list": {
         "before": 3,
@@ -139,8 +139,8 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3881,
-        "after": 3881,
+        "before": 3879,
+        "after": 3879,
         "removed": 0
       },
       "skk-domestic.list": {
@@ -149,8 +149,8 @@
         "removed": 693
       },
       "skk-reject.list": {
-        "before": 371,
-        "after": 352,
+        "before": 376,
+        "after": 357,
         "removed": 19
       },
       "spotify.list": {

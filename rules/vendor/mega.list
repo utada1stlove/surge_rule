@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/MEGA/MEGA.list
 # name: mega
-# fetched-at: 2026-12-07T03:28:46.218Z
+# fetched-at: 2026-12-08T07:40:57.918Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN-SUFFIX,mega.co.nz

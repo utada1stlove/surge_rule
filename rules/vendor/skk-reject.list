@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-07T03:28:44.385Z
+# fetched-at: 2026-12-08T07:40:55.445Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -172,6 +172,10 @@ DOMAIN-KEYWORD,httpdns.gslb.yy.com
 DOMAIN-KEYWORD,insights-collector.
 DOMAIN-KEYWORD,iqmetrics.
 DOMAIN-KEYWORD,jshosting
+DOMAIN-KEYWORD,load.gtm.
+DOMAIN-KEYWORD,load.sgtm.
+DOMAIN-KEYWORD,load.ss.
+DOMAIN-KEYWORD,load.sst.
 DOMAIN-KEYWORD,load.tracking.
 DOMAIN-KEYWORD,marketing.net
 DOMAIN-KEYWORD,mighbest
@@ -196,6 +200,7 @@ DOMAIN-KEYWORD,somniture.
 DOMAIN-KEYWORD,srepdata.
 DOMAIN-KEYWORD,sunnimiq
 DOMAIN-KEYWORD,telemetry.officeapps.live.com
+DOMAIN-KEYWORD,thegreatesthits.
 DOMAIN-KEYWORD,thetollroads-
 DOMAIN-KEYWORD,this_rule_set_is_made_by_sukkaw
 DOMAIN-KEYWORD,tlauncher
