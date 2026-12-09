@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-08T07:40:55.445Z
+# fetched-at: 2026-12-09T06:43:56.912Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-08T07:40:59.372Z
-# deduped-against: diy+generated (328876 rules)
+# deduped-at: 2026-12-09T06:43:59.358Z
+# deduped-against: diy+generated (330313 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aedns.weixin.qq.com
@@ -177,7 +177,9 @@ DOMAIN-KEYWORD,jshosting
 DOMAIN-KEYWORD,load.gtm.
 DOMAIN-KEYWORD,load.sgtm.
 DOMAIN-KEYWORD,load.ss.
+DOMAIN-KEYWORD,load.ssgtm.
 DOMAIN-KEYWORD,load.sst.
+DOMAIN-KEYWORD,load.stape.
 DOMAIN-KEYWORD,load.tracking.
 DOMAIN-KEYWORD,marketing.net
 DOMAIN-KEYWORD,mighbest

@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ThomsonReuters/ThomsonReuters.list
 # name: thomson-reuters
-# fetched-at: 2026-12-08T07:40:57.449Z
+# fetched-at: 2026-12-09T06:43:58.184Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-08T07:40:59.373Z
-# deduped-against: diy+generated (328876 rules)
+# deduped-at: 2026-12-09T06:43:59.359Z
+# deduped-against: diy+generated (330313 rules)
 
 DOMAIN-SUFFIX,aranzadi.es
 DOMAIN-SUFFIX,corepublishingsolutions.com

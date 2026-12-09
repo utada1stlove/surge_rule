@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:40:59.375Z",
+  "generated_at": "2026-12-09T06:43:59.360Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 328776,
-    "vendor": 298416,
+    "generated": 330213,
+    "vendor": 298415,
     "shadowed_generated": 147,
-    "shadowed_vendor": 177627,
-    "total_shadowed": 177774,
+    "shadowed_vendor": 177138,
+    "total_shadowed": 177285,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 115507,
-        "removed": 175667
+        "after": 115996,
+        "removed": 175178
       },
       "anthropic.list": {
         "before": 3,
@@ -139,8 +139,8 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3879,
-        "after": 3879,
+        "before": 3876,
+        "after": 3876,
         "removed": 0
       },
       "skk-domestic.list": {
@@ -149,8 +149,8 @@
         "removed": 693
       },
       "skk-reject.list": {
-        "before": 376,
-        "after": 357,
+        "before": 378,
+        "after": 359,
         "removed": 19
       },
       "spotify.list": {
@@ -1615,11 +1615,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,0c484j022z.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,0c6bdc3ecc.cfabf1ef11.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
@@ -3425,6 +3420,11 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,123p.interheron.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.jaysjournal.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     }
