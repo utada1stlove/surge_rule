@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-09T06:43:57.904Z
+# fetched-at: 2026-12-10T10:22:39.304Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-09T06:43:59.357Z
-# deduped-against: diy+generated (330313 rules)
+# deduped-at: 2026-12-10T10:22:41.665Z
+# deduped-against: diy+generated (330022 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
@@ -153,6 +153,7 @@ DOMAIN-SUFFIX,sevencdn.com
 DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sina.cn
+DOMAIN-SUFFIX,sinaapp.com
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,sinajs.cn
 DOMAIN-SUFFIX,sinajs.com

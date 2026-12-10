@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list
 # name: tiktok
-# fetched-at: 2026-12-09T06:43:56.785Z
+# fetched-at: 2026-12-10T10:22:37.690Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-09T06:43:59.359Z
-# deduped-against: diy+generated (330313 rules)
+# deduped-at: 2026-12-10T10:22:41.667Z
+# deduped-against: diy+generated (330022 rules)
 
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com

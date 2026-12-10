@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Whatsapp/Whatsapp.list
 # name: whatsapp
-# fetched-at: 2026-12-09T06:43:56.229Z
+# fetched-at: 2026-12-10T10:22:36.546Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-09T06:43:59.360Z
-# deduped-against: diy+generated (330313 rules)
+# deduped-at: 2026-12-10T10:22:41.668Z
+# deduped-against: diy+generated (330022 rules)
 
 DOMAIN,graph.facebook.com
 DOMAIN-KEYWORD,whatsapp

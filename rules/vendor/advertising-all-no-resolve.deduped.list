@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-09T06:43:57.786Z
+# fetched-at: 2026-12-10T10:22:39.204Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-09T06:43:59.324Z
-# deduped-against: diy+generated (330313 rules)
+# deduped-at: 2026-12-10T10:22:41.629Z
+# deduped-against: diy+generated (330022 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -18619,6 +18619,7 @@ DOMAIN-SUFFIX,50services.net
 DOMAIN-SUFFIX,510599.com
 DOMAIN-SUFFIX,510mall.com
 DOMAIN-SUFFIX,5125129.com
+DOMAIN-SUFFIX,512612.com
 DOMAIN-SUFFIX,5134d63209.com
 DOMAIN-SUFFIX,5137395ccc.com
 DOMAIN-SUFFIX,513hch.com
@@ -20134,6 +20135,7 @@ DOMAIN-SUFFIX,96hexer.net
 DOMAIN-SUFFIX,96kso.online
 DOMAIN-SUFFIX,96mob.com
 DOMAIN-SUFFIX,96rj.icu
+DOMAIN-SUFFIX,9700hg.com
 DOMAIN-SUFFIX,970vantage.net
 DOMAIN-SUFFIX,9735476.sender.skyscanner.com
 DOMAIN-SUFFIX,9735476.sender.skyscanner.net
@@ -21627,6 +21629,7 @@ DOMAIN-SUFFIX,ad-cn.jovcloud.com
 DOMAIN-SUFFIX,ad-display.wikawika.xyz
 DOMAIN-SUFFIX,ad-guardian.com
 DOMAIN-SUFFIX,ad-locus.com
+DOMAIN-SUFFIX,ad-mix.de
 DOMAIN-SUFFIX,ad-paradise.com
 DOMAIN-SUFFIX,ad-platform.jmty.jp
 DOMAIN-SUFFIX,ad-shield.io
@@ -22254,6 +22257,7 @@ DOMAIN-SUFFIX,adro.pro
 DOMAIN-SUFFIX,adrock.ua
 DOMAIN-SUFFIX,adroitcertain.com
 DOMAIN-SUFFIX,adroitontoconstraint.com
+DOMAIN-SUFFIX,adrolays.de
 DOMAIN-SUFFIX,adrooz.com
 DOMAIN-SUFFIX,adrsbl.io
 DOMAIN-SUFFIX,adrscibgiosrk.website
@@ -29212,6 +29216,7 @@ DOMAIN-SUFFIX,biabfqq.icu
 DOMAIN-SUFFIX,biakvwhahqeto.site
 DOMAIN-SUFFIX,bialithicket.com
 DOMAIN-SUFFIX,biandaosheng.com
+DOMAIN-SUFFIX,bianxianwu.com
 DOMAIN-SUFFIX,biaoshipai.net
 DOMAIN-SUFFIX,biaqghckapnum.online
 DOMAIN-SUFFIX,biassedlunker.cfd
@@ -55944,6 +55949,7 @@ DOMAIN-SUFFIX,huobjyrgiqftf.site
 DOMAIN-SUFFIX,huodong.pl.youku.com
 DOMAIN-SUFFIX,huodong.vip.youku.com
 DOMAIN-SUFFIX,huodonghezi.cn
+DOMAIN-SUFFIX,huodonghezi.com
 DOMAIN-SUFFIX,huoju.asia
 DOMAIN-SUFFIX,huomob.com
 DOMAIN-SUFFIX,huoxingtan66.com
@@ -57120,6 +57126,7 @@ DOMAIN-SUFFIX,ilinouck.net
 DOMAIN-SUFFIX,ilinxi.cc
 DOMAIN-SUFFIX,ilius.net
 DOMAIN-SUFFIX,ilkmawgod.site
+DOMAIN-SUFFIX,ilkwork.com
 DOMAIN-SUFFIX,illallwoe.com
 DOMAIN-SUFFIX,illegaleaglewhistling.com
 DOMAIN-SUFFIX,illegallyshoulder.com
@@ -60360,6 +60367,7 @@ DOMAIN-SUFFIX,jigsawstitlike.click
 DOMAIN-SUFFIX,jiguang.cn
 DOMAIN-SUFFIX,jiguangyi.com.cn
 DOMAIN-SUFFIX,jiguangzhuisu.com
+DOMAIN-SUFFIX,jihehuaban.com
 DOMAIN-SUFFIX,jihehuaban.com.cn
 DOMAIN-SUFFIX,jiiglogwdkcqwou.xyz
 DOMAIN-SUFFIX,jiirz.com
@@ -69262,6 +69270,7 @@ DOMAIN-SUFFIX,lyitmjrtnnuwj.website
 DOMAIN-SUFFIX,lyixqfjthefph.online
 DOMAIN-SUFFIX,lyjegushe.pro
 DOMAIN-SUFFIX,lyjk.1391.com
+DOMAIN-SUFFIX,lyjq9gwob.com
 DOMAIN-SUFFIX,lyjz001.com
 DOMAIN-SUFFIX,lyjznnanareay.top
 DOMAIN-SUFFIX,lyjznnanarmen.top
@@ -101056,7 +101065,6 @@ DOMAIN-SUFFIX,touracohaying.cfd
 DOMAIN-SUFFIX,touracopilaf.com
 DOMAIN-SUFFIX,touracostephe.com
 DOMAIN-SUFFIX,touringfewsome.rest
-DOMAIN-SUFFIX,tourism.visitorlando.com
 DOMAIN-SUFFIX,tourismpatron.com
 DOMAIN-SUFFIX,tourismwea.shop
 DOMAIN-SUFFIX,tournamentdouble.com
@@ -114276,6 +114284,7 @@ DOMAIN-SUFFIX,zdh11020lo.com
 DOMAIN-SUFFIX,zdh11021lo.com
 DOMAIN-SUFFIX,zdh11030lo.com
 DOMAIN-SUFFIX,zdh11031lo.com
+DOMAIN-SUFFIX,zdh11040lo.com
 DOMAIN-SUFFIX,zdh11041lo.com
 DOMAIN-SUFFIX,zdh11050lo.com
 DOMAIN-SUFFIX,zdh11051lo.com
