@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Dropbox/Dropbox.list
 # name: dropbox
-# fetched-at: 2026-12-10T10:22:40.217Z
+# fetched-at: 2026-12-11T11:33:54.893Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-10T10:22:41.659Z
-# deduped-against: diy+generated (330022 rules)
+# deduped-at: 2026-12-11T11:33:56.419Z
+# deduped-against: diy+generated (330406 rules)
 
 DOMAIN-SUFFIX,dropbox.zendesk.com
 DOMAIN-SUFFIX,paper-attachments.s3.amazonaws.com

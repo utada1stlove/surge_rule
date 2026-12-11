@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-10T10:22:37.811Z
+# fetched-at: 2026-12-11T11:33:52.746Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe

@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-10T10:22:39.204Z
+# fetched-at: 2026-12-11T11:33:54.073Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-10T10:22:41.629Z
-# deduped-against: diy+generated (330022 rules)
+# deduped-at: 2026-12-11T11:33:56.395Z
+# deduped-against: diy+generated (330406 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -27519,6 +27519,7 @@ DOMAIN-SUFFIX,bace10.top
 DOMAIN-SUFFIX,bachou.cn
 DOMAIN-SUFFIX,bacilliacis.help
 DOMAIN-SUFFIX,bacishushaby.com
+DOMAIN-SUFFIX,backbeatmedia.com
 DOMAIN-SUFFIX,backetkidlike.com
 DOMAIN-SUFFIX,backfireaccording.com
 DOMAIN-SUFFIX,backfiremountslippery.com
