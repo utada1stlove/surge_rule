@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/apple_cn.conf
 # name: apple-cn
-# fetched-at: 2026-12-11T11:33:54.298Z
+# fetched-at: 2026-12-12T11:50:57.992Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-11T11:33:56.416Z
-# deduped-against: diy+generated (330406 rules)
+# deduped-at: 2026-12-12T11:50:59.872Z
+# deduped-against: diy+generated (330718 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.smoot.apple.cn

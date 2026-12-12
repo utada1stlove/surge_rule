@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-11T11:33:54.073Z
+# fetched-at: 2026-12-12T11:50:57.755Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-11T11:33:56.395Z
-# deduped-against: diy+generated (330406 rules)
+# deduped-at: 2026-12-12T11:50:59.839Z
+# deduped-against: diy+generated (330718 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -21730,7 +21730,6 @@ DOMAIN-SUFFIX,ad.pixnet.in
 DOMAIN-SUFFIX,ad.pixnet.net
 DOMAIN-SUFFIX,ad.player.baidu.com
 DOMAIN-SUFFIX,ad.proxy.sh
-DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.rambler.ru
 DOMAIN-SUFFIX,ad.rednet.cn
 DOMAIN-SUFFIX,ad.seeyouyima.com
@@ -66697,6 +66696,7 @@ DOMAIN-SUFFIX,lnkfast.com
 DOMAIN-SUFFIX,lnkvv.com
 DOMAIN-SUFFIX,lnkyqvkyznkvz.top
 DOMAIN-SUFFIX,lnlaijqykxaom.site
+DOMAIN-SUFFIX,lnme1q1qa.com
 DOMAIN-SUFFIX,lnmgbwnfxqmco.online
 DOMAIN-SUFFIX,lnmwhzzpdseou.online
 DOMAIN-SUFFIX,lnnjnv.xyz
@@ -98566,6 +98566,7 @@ DOMAIN-SUFFIX,taohanpai.com
 DOMAIN-SUFFIX,taojin1688.com
 DOMAIN-SUFFIX,taolecun.com
 DOMAIN-SUFFIX,taomato.com
+DOMAIN-SUFFIX,taomike.com
 DOMAIN-SUFFIX,taonforhavinga.info
 DOMAIN-SUFFIX,taorun.com
 DOMAIN-SUFFIX,taose06.com
@@ -98760,6 +98761,7 @@ DOMAIN-SUFFIX,tb060x.corp.youdao.com
 DOMAIN-SUFFIX,tb104x.corp.youdao.com
 DOMAIN-SUFFIX,tb1u.com
 DOMAIN-SUFFIX,tb3t.xyz
+DOMAIN-SUFFIX,tb4gv2cp5z.com
 DOMAIN-SUFFIX,tba.smrtp.link
 DOMAIN-SUFFIX,tbaffiliate.com
 DOMAIN-SUFFIX,tbaia.com
