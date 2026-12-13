@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PikPak/PikPak.list
 # name: pikpak
-# fetched-at: 2026-12-12T11:50:58.659Z
+# fetched-at: 2026-12-13T09:39:21.295Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-12T11:50:59.879Z
-# deduped-against: diy+generated (330718 rules)
+# deduped-at: 2026-12-13T09:39:22.170Z
+# deduped-against: diy+generated (331056 rules)
 
 DOMAIN-KEYWORD,mypikpak
 DOMAIN-SUFFIX,dlandroid.rcv.sandai.net

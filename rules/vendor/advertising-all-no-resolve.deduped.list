@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-12T11:50:57.755Z
+# fetched-at: 2026-12-13T09:39:20.369Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-12T11:50:59.839Z
-# deduped-against: diy+generated (330718 rules)
+# deduped-at: 2026-12-13T09:39:22.149Z
+# deduped-against: diy+generated (331056 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -21879,6 +21879,7 @@ DOMAIN-SUFFIX,adcina.de
 DOMAIN-SUFFIX,adcitrus.com
 DOMAIN-SUFFIX,adcl.pchome.com.tw
 DOMAIN-SUFFIX,adcl1ckspr0f1t.com
+DOMAIN-SUFFIX,adclick.com
 DOMAIN-SUFFIX,adclick.g.doublecklick.net
 DOMAIN-SUFFIX,adclickstats.net
 DOMAIN-SUFFIX,adclixx.net
@@ -28806,6 +28807,7 @@ DOMAIN-SUFFIX,berlinsnevoid.com
 DOMAIN-SUFFIX,bermudaamowt.com
 DOMAIN-SUFFIX,bernooemerges.qpon
 DOMAIN-SUFFIX,beroeform.qpon
+DOMAIN-SUFFIX,berp.com
 DOMAIN-SUFFIX,berretoakums.qpon
 DOMAIN-SUFFIX,berriesresound.com
 DOMAIN-SUFFIX,berriesstring.com
@@ -33814,6 +33816,7 @@ DOMAIN-SUFFIX,chistkavivos.help
 DOMAIN-SUFFIX,chistochisto.com
 DOMAIN-SUFFIX,chitbillety.website
 DOMAIN-SUFFIX,chitchaudsoax.net
+DOMAIN-SUFFIX,chitika.net
 DOMAIN-SUFFIX,chitinseuclase.help
 DOMAIN-SUFFIX,chitonsgirns.qpon
 DOMAIN-SUFFIX,chitshuqh.com
@@ -35481,6 +35484,7 @@ DOMAIN-SUFFIX,comporthunder.uno
 DOMAIN-SUFFIX,compose99.com
 DOMAIN-SUFFIX,composed-virus.pro
 DOMAIN-SUFFIX,composurepossess.com
+DOMAIN-SUFFIX,comprabanner.it
 DOMAIN-SUFFIX,compregimmerse.qpon
 DOMAIN-SUFFIX,comprehendbighearted.com
 DOMAIN-SUFFIX,comprehendpaying.com
@@ -72988,7 +72992,6 @@ DOMAIN-SUFFIX,moonsade.com
 DOMAIN-SUFFIX,moonveto.com
 DOMAIN-SUFFIX,moonvids.online
 DOMAIN-SUFFIX,moonvids.space
-DOMAIN-SUFFIX,moonwager.com
 DOMAIN-SUFFIX,moonwaytimbery.rest
 DOMAIN-SUFFIX,moonwish.com.cn
 DOMAIN-SUFFIX,moopseechuke.net
@@ -83173,6 +83176,7 @@ DOMAIN-SUFFIX,practicemanagement.securitiesamerica.com
 DOMAIN-SUFFIX,practicepeter.com
 DOMAIN-SUFFIX,practivate.adobe.com
 DOMAIN-SUFFIX,practthreat.club
+DOMAIN-SUFFIX,praddpro.de
 DOMAIN-SUFFIX,pradma.com
 DOMAIN-SUFFIX,praelant.com
 DOMAIN-SUFFIX,prahfoleruna.com
@@ -93288,6 +93292,7 @@ DOMAIN-SUFFIX,sidanarchy.com
 DOMAIN-SUFFIX,sidanarchy.net
 DOMAIN-SUFFIX,sidcauwhxaexi.space
 DOMAIN-SUFFIX,siddik.indianbookshopbd.com
+DOMAIN-SUFFIX,sidebar.angelfire.com
 DOMAIN-SUFFIX,sidebar.issuu.com
 DOMAIN-SUFFIX,sidebyx.com
 DOMAIN-SUFFIX,sidebyz.com
