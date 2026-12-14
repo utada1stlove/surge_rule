@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/MEGA/MEGA.list
 # name: mega
-# fetched-at: 2026-12-13T09:39:21.192Z
+# fetched-at: 2026-12-14T09:58:47.424Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-13T09:39:22.169Z
-# deduped-against: diy+generated (331056 rules)
+# deduped-at: 2026-12-14T09:58:48.711Z
+# deduped-against: diy+generated (331335 rules)
 
 IP-CIDR,185.206.24.0/22,no-resolve
 IP-CIDR,66.203.126.0/23,no-resolve
