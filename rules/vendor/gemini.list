@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list
 # name: gemini
-# fetched-at: 2026-12-14T09:58:45.208Z
+# fetched-at: 2026-12-15T16:01:15.927Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,ai.google.dev

@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Discord/Discord.list
 # name: discord
-# fetched-at: 2026-12-14T09:58:45.026Z
+# fetched-at: 2026-12-15T16:01:15.717Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN-SUFFIX,airhorn.solutions

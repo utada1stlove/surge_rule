@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/ip/china_ip.conf
 # name: skk-china-ip
-# fetched-at: 2026-12-14T09:58:46.916Z
+# fetched-at: 2026-12-15T16:01:18.123Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-14T09:58:48.716Z
-# deduped-against: diy+generated (331335 rules)
+# deduped-at: 2026-12-15T16:01:20.400Z
+# deduped-against: diy+generated (331657 rules)
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,1.1.8.0/24
@@ -722,7 +722,7 @@ IP-CIDR,103.96.148.0/22
 IP-CIDR,103.96.214.0/23
 IP-CIDR,103.96.224.0/23
 IP-CIDR,103.96.8.0/22
-IP-CIDR,103.97.112.0/23
+IP-CIDR,103.97.112.0/22
 IP-CIDR,103.97.60.0/24
 IP-CIDR,103.98.125.0/24
 IP-CIDR,103.98.127.0/24
@@ -2058,6 +2058,7 @@ IP-CIDR,161.189.0.0/16
 IP-CIDR,161.207.0.0/16
 IP-CIDR,162.105.0.0/16
 IP-CIDR,162.14.0.0/16
+IP-CIDR,162.4.168.0/24
 IP-CIDR,163.0.0.0/16
 IP-CIDR,163.125.0.0/16
 IP-CIDR,163.128.254.0/23

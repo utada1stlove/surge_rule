@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-14T09:58:46.728Z
+# fetched-at: 2026-12-15T16:01:17.840Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-14T09:58:48.686Z
-# deduped-against: diy+generated (331335 rules)
+# deduped-at: 2026-12-15T16:01:20.364Z
+# deduped-against: diy+generated (331657 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -52223,6 +52223,7 @@ DOMAIN-SUFFIX,grounsaubsoalt.net
 DOMAIN-SUFFIX,group-ib.ru
 DOMAIN-SUFFIX,groupa.onlylady.com
 DOMAIN-SUFFIX,groupcomebackheadphone.com
+DOMAIN-SUFFIX,groupiklan.com
 DOMAIN-SUFFIX,groupsingusie.net
 DOMAIN-SUFFIX,groupsrider.com
 DOMAIN-SUFFIX,grourded.net
@@ -57072,6 +57073,7 @@ DOMAIN-SUFFIX,ikjzwgcg.com
 DOMAIN-SUFFIX,ikkakvnicwguw.store
 DOMAIN-SUFFIX,ikkihofvv.com
 DOMAIN-SUFFIX,iklangratis88.com
+DOMAIN-SUFFIX,iklantelevisi.com
 DOMAIN-SUFFIX,iklantop.net
 DOMAIN-SUFFIX,iklghjooyj.com
 DOMAIN-SUFFIX,iklzkvvbogjsi.space
@@ -103375,6 +103377,7 @@ DOMAIN-SUFFIX,uaaoiuxdriogb.space
 DOMAIN-SUFFIX,uabkqdfvtguvj.online
 DOMAIN-SUFFIX,uablxavqtlinl.space
 DOMAIN-SUFFIX,uacugnyezgqvp.site
+DOMAIN-SUFFIX,uadexchange.com
 DOMAIN-SUFFIX,uads.info
 DOMAIN-SUFFIX,uads.pw
 DOMAIN-SUFFIX,uads.store
