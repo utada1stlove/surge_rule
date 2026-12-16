@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:01:20.405Z",
+  "generated_at": "2026-12-16T09:50:06.553Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 331557,
+    "generated": 333373,
     "vendor": 298404,
     "shadowed_generated": 147,
-    "shadowed_vendor": 177116,
-    "total_shadowed": 177263,
+    "shadowed_vendor": 175715,
+    "total_shadowed": 175862,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 116017,
-        "removed": 175157
+        "after": 117418,
+        "removed": 173756
       },
       "anthropic.list": {
         "before": 3,
@@ -1035,11 +1035,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,00c8741ed3.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,00ef400e98.3a1ebd5d26.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
@@ -2584,11 +2579,6 @@
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
     {
-      "rule": "DOMAIN-SUFFIX,119dbc9238.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
       "rule": "DOMAIN-SUFFIX,11b5e84fb9.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
@@ -3425,6 +3415,16 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,123p.jaysjournal.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.jetswhiteout.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.jugofsnyder.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     }

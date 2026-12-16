@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleDrive/GoogleDrive.list
 # name: googledrive
-# fetched-at: 2026-12-15T16:01:18.961Z
+# fetched-at: 2026-12-16T09:50:05.171Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-15T16:01:20.395Z
-# deduped-against: diy+generated (331657 rules)
+# deduped-at: 2026-12-16T09:50:06.545Z
+# deduped-against: diy+generated (333473 rules)
 
 DOMAIN,www.googleapis.com
 PROCESS-NAME,BackupandSync
