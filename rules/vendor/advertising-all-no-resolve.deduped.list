@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-16T09:50:04.282Z
+# fetched-at: 2026-12-17T02:22:46.396Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-16T09:50:06.515Z
-# deduped-against: diy+generated (333473 rules)
+# deduped-at: 2026-12-17T02:22:48.635Z
+# deduped-against: diy+generated (333788 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -20439,6 +20439,7 @@ DOMAIN-SUFFIX,a.rensheng5.com
 DOMAIN-SUFFIX,a.sbnw.in
 DOMAIN-SUFFIX,a.shczz.com
 DOMAIN-SUFFIX,a.shuoshuodaquan.net
+DOMAIN-SUFFIX,a.smartfloralab.com
 DOMAIN-SUFFIX,a.solarmovie.is
 DOMAIN-SUFFIX,a.tellonym.me
 DOMAIN-SUFFIX,a.thefreethoughtproject.com
@@ -56286,6 +56287,7 @@ DOMAIN-SUFFIX,hubbubtheol.com
 DOMAIN-SUFFIX,hubbysyndoc.com
 DOMAIN-SUFFIX,hubcapswhein.shop
 DOMAIN-SUFFIX,hubertbeveled.shop
+DOMAIN-SUFFIX,hubiazhi.com
 DOMAIN-SUFFIX,hubojd.com
 DOMAIN-SUFFIX,hubristambacs.com
 DOMAIN-SUFFIX,hubsaugees.net
@@ -57365,7 +57367,6 @@ DOMAIN-SUFFIX,igenfhyirixubn.xyz
 DOMAIN-SUFFIX,igetsend.ru
 DOMAIN-SUFFIX,igexlg.weltbild.de
 DOMAIN-SUFFIX,igg.biz
-DOMAIN-SUFFIX,iggdf88.com
 DOMAIN-SUFFIX,ightdecipientconc.info
 DOMAIN-SUFFIX,igiivlcseigak.space
 DOMAIN-SUFFIX,igilzjquddizp.space
@@ -91335,6 +91336,7 @@ DOMAIN-SUFFIX,s.saucisson-rebellion.fr
 DOMAIN-SUFFIX,s.seelenverwandter.de
 DOMAIN-SUFFIX,s.shahjadibd.com
 DOMAIN-SUFFIX,s.sick.com
+DOMAIN-SUFFIX,s.smartfloralab.com
 DOMAIN-SUFFIX,s.stein-hgs.de
 DOMAIN-SUFFIX,s.swishpick.com
 DOMAIN-SUFFIX,s.temaidi.com
