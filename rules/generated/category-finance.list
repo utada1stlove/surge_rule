@@ -2,8 +2,6 @@
 # geosite: category-finance
 # Do not edit manually; regenerate with tools/generate-geosite.mjs.
 
-DOMAIN,edu.tinkoff.ru
-DOMAIN,education.tbank.ru
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,visor.sberbank.ru
