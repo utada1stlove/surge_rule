@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
 # name: openai
-# fetched-at: 2026-12-17T02:22:44.726Z
+# fetched-at: 2026-12-18T01:29:17.713Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,browser-intake-datadoghq.com

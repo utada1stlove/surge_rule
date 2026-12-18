@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-17T02:22:46.396Z
+# fetched-at: 2026-12-18T01:29:20.289Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-17T02:22:48.635Z
-# deduped-against: diy+generated (333788 rules)
+# deduped-at: 2026-12-18T01:29:22.437Z
+# deduped-against: diy+generated (334273 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -23008,7 +23008,6 @@ DOMAIN-SUFFIX,agile-perspective.pro
 DOMAIN-SUFFIX,agile365enterprise.com
 DOMAIN-SUFFIX,agilecrm.com
 DOMAIN-SUFFIX,agiledata7.com
-DOMAIN-SUFFIX,agilesrv.com
 DOMAIN-SUFFIX,agility.citizensbank.com
 DOMAIN-SUFFIX,agingravenous.com
 DOMAIN-SUFFIX,aginnercheated.help
@@ -24506,7 +24505,6 @@ DOMAIN-SUFFIX,anonymestupes.website
 DOMAIN-SUFFIX,anonymouswrangle.com
 DOMAIN-SUFFIX,anoocauzad.net
 DOMAIN-SUFFIX,anopportunitytost.com
-DOMAIN-SUFFIX,anopportunitytost.info
 DOMAIN-SUFFIX,anorrecenturybr.com
 DOMAIN-SUFFIX,anosiascegger.help
 DOMAIN-SUFFIX,another-surprise.pro
@@ -47178,11 +47176,13 @@ DOMAIN-SUFFIX,filmesonlinegratis.com
 DOMAIN-SUFFIX,filmicwiwi.cfd
 DOMAIN-SUFFIX,filmoljupci.com
 DOMAIN-SUFFIX,filmreorganizeford.com
+DOMAIN-SUFFIX,filter-eu.epikads.com
 DOMAIN-SUFFIX,filter-eu.goclickz.net
 DOMAIN-SUFFIX,filter-eu.srvqck.com
 DOMAIN-SUFFIX,filter-eu.srvqck2.com
 DOMAIN-SUFFIX,filter.bidmyads.com
 DOMAIN-SUFFIX,filter.domains-traffic.com
+DOMAIN-SUFFIX,filter.epikads.com
 DOMAIN-SUFFIX,filter.goclickz.net
 DOMAIN-SUFFIX,filter.rain.ad
 DOMAIN-SUFFIX,filter.srvqck.com
@@ -59331,6 +59331,7 @@ DOMAIN-SUFFIX,ip.breitbart.com
 DOMAIN-SUFFIX,ip.cliphunter.com
 DOMAIN-SUFFIX,ip.hivps.xyz
 DOMAIN-SUFFIX,ip.pichunter.com
+DOMAIN-SUFFIX,ip.ro
 DOMAIN-SUFFIX,ip.taobao.com
 DOMAIN-SUFFIX,ip2c.org
 DOMAIN-SUFFIX,ipadf.xyz
@@ -68966,6 +68967,7 @@ DOMAIN-SUFFIX,login.adopt.media
 DOMAIN-SUFFIX,login.amtechads.com
 DOMAIN-SUFFIX,login.bidmyads.com
 DOMAIN-SUFFIX,login.e-ticket.co.jp
+DOMAIN-SUFFIX,login.epikads.com
 DOMAIN-SUFFIX,login.globalsun.io
 DOMAIN-SUFFIX,loginbox.ru
 DOMAIN-SUFFIX,loginhood.io
@@ -90607,19 +90609,24 @@ DOMAIN-SUFFIX,rtarbunmsttpihj.xyz
 DOMAIN-SUFFIX,rtas.videocc.net
 DOMAIN-SUFFIX,rtau9pif4.com
 DOMAIN-SUFFIX,rtb-apac-v4.adsudo.com
+DOMAIN-SUFFIX,rtb-apac-v4.epikads.com
 DOMAIN-SUFFIX,rtb-apac-v4.oppa.media
 DOMAIN-SUFFIX,rtb-apac-v4.servvidisplay.com
 DOMAIN-SUFFIX,rtb-apac.servvidisplay.com
 DOMAIN-SUFFIX,rtb-eu-v4.adsudo.com
+DOMAIN-SUFFIX,rtb-eu-v4.epikads.com
 DOMAIN-SUFFIX,rtb-eu-v4.servvidisplay.com
 DOMAIN-SUFFIX,rtb-eu-v4.strongmetrics.io
 DOMAIN-SUFFIX,rtb-eu.adsudo.com
 DOMAIN-SUFFIX,rtb-eu.servvidisplay.com
 DOMAIN-SUFFIX,rtb-seller.com
 DOMAIN-SUFFIX,rtb-useast-v4.adsudo.com
+DOMAIN-SUFFIX,rtb-useast-v4.epikads.com
 DOMAIN-SUFFIX,rtb-useast-v4.oppa.media
 DOMAIN-SUFFIX,rtb-useast-v4.servvidisplay.com
+DOMAIN-SUFFIX,rtb-useast.epikads.com
 DOMAIN-SUFFIX,rtb-useast.servvidisplay.com
+DOMAIN-SUFFIX,rtb-uswest-v4.epikads.com
 DOMAIN-SUFFIX,rtb-uswest-v4.strongmetrics.io
 DOMAIN-SUFFIX,rtb-uswest.strongmetrics.io
 DOMAIN-SUFFIX,rtb.metrigo.com
@@ -97362,6 +97369,7 @@ DOMAIN-SUFFIX,static.bioprevent.hr
 DOMAIN-SUFFIX,static.danmu.baofeng.com
 DOMAIN-SUFFIX,static.domains-traffic.com
 DOMAIN-SUFFIX,static.duoshuo.com
+DOMAIN-SUFFIX,static.epikads.com
 DOMAIN-SUFFIX,static.flv.uuzuonline.com
 DOMAIN-SUFFIX,static.g.iqiyi.com
 DOMAIN-SUFFIX,static.g.ppstream.com
@@ -112965,10 +112973,12 @@ DOMAIN-SUFFIX,xmjajv.xyz
 DOMAIN-SUFFIX,xmktites.com
 DOMAIN-SUFFIX,xml-eu-v4.dmnlks-c.online
 DOMAIN-SUFFIX,xml-eu-v4.dmnlks-d.online
+DOMAIN-SUFFIX,xml-eu-v4.epikads.com
 DOMAIN-SUFFIX,xml-eu-v4.flowldsc.online
 DOMAIN-SUFFIX,xml-eu-v4.flowldsd.online
 DOMAIN-SUFFIX,xml-eu-v4.goclickz.net
 DOMAIN-SUFFIX,xml-eu-v4.nano329.pro
+DOMAIN-SUFFIX,xml-eu.epikads.com
 DOMAIN-SUFFIX,xml-eu.flowldsc.online
 DOMAIN-SUFFIX,xml-eu.nano329.pro
 DOMAIN-SUFFIX,xml-v4.amtechads.com
@@ -112976,6 +112986,7 @@ DOMAIN-SUFFIX,xml-v4.deepoceandrop.biz
 DOMAIN-SUFFIX,xml-v4.dmnlks-c.online
 DOMAIN-SUFFIX,xml-v4.dmnlks-d.online
 DOMAIN-SUFFIX,xml-v4.domains-traffic.com
+DOMAIN-SUFFIX,xml-v4.epikads.com
 DOMAIN-SUFFIX,xml-v4.flowldsd.online
 DOMAIN-SUFFIX,xml-v4.goclickz.net
 DOMAIN-SUFFIX,xml-v4.nano329.pro
@@ -112987,6 +112998,7 @@ DOMAIN-SUFFIX,xml.deepoceandrop.biz
 DOMAIN-SUFFIX,xml.dmnlks-c.online
 DOMAIN-SUFFIX,xml.dmnlks-d.online
 DOMAIN-SUFFIX,xml.domains-traffic.com
+DOMAIN-SUFFIX,xml.epikads.com
 DOMAIN-SUFFIX,xml.flowldsd.online
 DOMAIN-SUFFIX,xml.galsoillyoucom.com
 DOMAIN-SUFFIX,xml.goclickz.net
@@ -114433,7 +114445,6 @@ DOMAIN-SUFFIX,yizj5fcwaj.com
 DOMAIN-SUFFIX,yjbdyjnctgj.top
 DOMAIN-SUFFIX,yjcckvcaln.net
 DOMAIN-SUFFIX,yjdaxcnfowbji.com
-DOMAIN-SUFFIX,yjdzqszsqttiy.store
 DOMAIN-SUFFIX,yje912.cn
 DOMAIN-SUFFIX,yjepztzvncndf.tech
 DOMAIN-SUFFIX,yjgkcbvmnqnicep.xyz

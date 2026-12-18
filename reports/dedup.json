@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:22:48.676Z",
+  "generated_at": "2026-12-18T01:29:22.478Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 333688,
-    "vendor": 298395,
+    "generated": 334173,
+    "vendor": 298394,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175713,
-    "total_shadowed": 175860,
+    "shadowed_vendor": 175702,
+    "total_shadowed": 175849,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 117420,
-        "removed": 173754
+        "after": 117431,
+        "removed": 173743
       },
       "anthropic.list": {
         "before": 3,
@@ -24,13 +24,13 @@
         "removed": 3
       },
       "apple-cn.list": {
-        "before": 10,
-        "after": 10,
+        "before": 9,
+        "after": 9,
         "removed": 0
       },
       "apple-services.list": {
-        "before": 26,
-        "after": 26,
+        "before": 25,
+        "after": 25,
         "removed": 0
       },
       "apple-tv.list": {
@@ -139,18 +139,18 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3856,
-        "after": 3856,
+        "before": 3854,
+        "after": 3854,
         "removed": 0
       },
       "skk-domestic.list": {
-        "before": 879,
-        "after": 187,
+        "before": 878,
+        "after": 186,
         "removed": 692
       },
       "skk-reject.list": {
-        "before": 378,
-        "after": 359,
+        "before": 377,
+        "after": 358,
         "removed": 19
       },
       "spotify.list": {

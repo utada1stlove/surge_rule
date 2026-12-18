@@ -1,9 +1,8 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-17T02:22:45.224Z
+# fetched-at: 2026-12-18T01:29:18.560Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,api-js.mixpanel.com
 DOMAIN,api.iterable.com
@@ -374,8 +373,8 @@ IP-CIDR,47.101.175.206/32,no-resolve
 IP-CIDR,59.111.239.61/32,no-resolve
 IP-CIDR,59.111.239.62/32,no-resolve
 IP-CIDR,59.82.99.47/32,no-resolve
-IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
-IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve
+IP-CIDR6,2402:4e00:1200:ed00::9089:6dac:96b6/128,no-resolve
+IP-CIDR6,2402:4e00:1900:1700::9554:1ad9:c3a/128,no-resolve
 IP-CIDR6,2402:db40:5100:1011::5/128,no-resolve
 IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 URL-REGEX,/\d+/resolve
