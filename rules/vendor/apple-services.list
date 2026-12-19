@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # name: apple-services
-# fetched-at: 2026-12-18T01:29:20.479Z
+# fetched-at: 2026-12-19T01:16:50.205Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN-SUFFIX,aaplimg.com

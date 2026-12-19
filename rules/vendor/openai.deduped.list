@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list
 # name: openai
-# fetched-at: 2026-12-18T01:29:17.713Z
+# fetched-at: 2026-12-19T01:16:48.308Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-18T01:29:22.472Z
-# deduped-against: diy+generated (334273 rules)
+# deduped-at: 2026-12-19T01:16:52.232Z
+# deduped-against: diy+generated (334518 rules)
 
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,openai-api.arkoselabs.com

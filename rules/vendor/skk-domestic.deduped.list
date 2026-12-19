@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-18T01:29:20.380Z
+# fetched-at: 2026-12-19T01:16:50.081Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-18T01:29:22.476Z
-# deduped-against: diy+generated (334273 rules)
+# deduped-at: 2026-12-19T01:16:52.235Z
+# deduped-against: diy+generated (334518 rules)
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
@@ -13,6 +13,7 @@ DOMAIN,assets2.xboxlive.cn
 DOMAIN,b23.tv
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN,challenges.cloudflare-cn.com
+DOMAIN,cn.download.nvidia.com
 DOMAIN,comet.jianguoyun.com
 DOMAIN,config.ubnt.com
 DOMAIN,dl.ubnt.com
@@ -22,6 +23,7 @@ DOMAIN,dot.pub
 DOMAIN,gstore.val.manlaxy.com
 DOMAIN,i.dell.com
 DOMAIN,kms.03k.org
+DOMAIN,lv.queniujq.cn
 DOMAIN,media.cdn.queniuqe.com
 DOMAIN,ocsp.globalsign.com
 DOMAIN,ocsp2.globalsign.com
@@ -134,11 +136,9 @@ DOMAIN-SUFFIX,nmc.cn
 DOMAIN-SUFFIX,nubia.cn
 DOMAIN-SUFFIX,officewebapps.cn
 DOMAIN-SUFFIX,oneplus.cn
-DOMAIN-SUFFIX,oneplus.net
 DOMAIN-SUFFIX,onlinedown.com
 DOMAIN-SUFFIX,oppo.cn
 DOMAIN-SUFFIX,opposhop.cn
-DOMAIN-SUFFIX,opstatics.com
 DOMAIN-SUFFIX,org.cn
 DOMAIN-SUFFIX,osgeo.cn
 DOMAIN-SUFFIX,outlook.cn
@@ -146,16 +146,13 @@ DOMAIN-SUFFIX,php.cn
 DOMAIN-SUFFIX,pplive.cn
 DOMAIN-SUFFIX,qiyou.cn
 DOMAIN-SUFFIX,quark.cn
-DOMAIN-SUFFIX,realme.com
 DOMAIN-SUFFIX,rsproxy.cn
 DOMAIN-SUFFIX,sevencdn.com
 DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sina.cn
-DOMAIN-SUFFIX,sinaapp.com
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,sinajs.cn
-DOMAIN-SUFFIX,sinajs.com
 DOMAIN-SUFFIX,sm.cn
 DOMAIN-SUFFIX,soulapp.cn
 DOMAIN-SUFFIX,steam.clngaa.com
@@ -176,13 +173,13 @@ DOMAIN-SUFFIX,udqqimg.com
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,west.cn
 DOMAIN-SUFFIX,wmsj.cn
+DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,wo.cn
 DOMAIN-SUFFIX,wosms.cn
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,wpscdn.cn
 DOMAIN-SUFFIX,xiaomi.cn
 DOMAIN-SUFFIX,xiaote.net
-DOMAIN-SUFFIX,xiaoxiaapi.com
 DOMAIN-SUFFIX,yunpan.cn
 DOMAIN-SUFFIX,yzcdn.cn
 DOMAIN-SUFFIX,zhangzs.com

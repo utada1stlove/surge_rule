@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:29:22.478Z",
+  "generated_at": "2026-12-19T01:16:52.236Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 334173,
-    "vendor": 298394,
+    "generated": 334418,
+    "vendor": 298396,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175702,
-    "total_shadowed": 175849,
+    "shadowed_vendor": 175704,
+    "total_shadowed": 175851,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 117431,
-        "removed": 173743
+        "after": 117432,
+        "removed": 173742
       },
       "anthropic.list": {
         "before": 3,
@@ -139,14 +139,14 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3854,
-        "after": 3854,
+        "before": 3856,
+        "after": 3856,
         "removed": 0
       },
       "skk-domestic.list": {
         "before": 878,
-        "after": 186,
-        "removed": 692
+        "after": 183,
+        "removed": 695
       },
       "skk-reject.list": {
         "before": 377,
@@ -930,7 +930,7 @@
   "shadowed_vendor": [
     {
       "rule": "DOMAIN,clickserve.dartsearch.net",
-      "shadowed_by": "rules/generated/cn.list",
+      "shadowed_by": "rules/generated/google-cn.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
     {
