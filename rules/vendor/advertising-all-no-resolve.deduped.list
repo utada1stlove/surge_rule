@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-19T01:16:49.973Z
+# fetched-at: 2026-12-20T00:55:47.782Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-19T01:16:52.209Z
-# deduped-against: diy+generated (334518 rules)
+# deduped-at: 2026-12-20T00:55:50.059Z
+# deduped-against: diy+generated (334874 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -22299,6 +22299,7 @@ DOMAIN-SUFFIX,adrsp.net
 DOMAIN-SUFFIX,adrtx.net
 DOMAIN-SUFFIX,adru.net
 DOMAIN-SUFFIX,ads-6686.top
+DOMAIN-SUFFIX,ads-api.stuff.co.nz
 DOMAIN-SUFFIX,ads-im-netz.de
 DOMAIN-SUFFIX,ads-link.net
 DOMAIN-SUFFIX,ads-v-darwin.hulustream.com
@@ -24294,6 +24295,7 @@ DOMAIN-SUFFIX,analytics-rhwg.rhcloud.com
 DOMAIN-SUFFIX,analytics-server.arras.cx
 DOMAIN-SUFFIX,analytics2.socialblade.com
 DOMAIN-SUFFIX,analytics3.starschina.com
+DOMAIN-SUFFIX,analyticsapi.happypancake.net
 DOMAIN-SUFFIX,analyticsapi.qogita.com
 DOMAIN-SUFFIX,analyticschecker.com
 DOMAIN-SUFFIX,analyticsncc.net
@@ -35665,7 +35667,6 @@ DOMAIN-SUFFIX,comporthunder.uno
 DOMAIN-SUFFIX,compose99.com
 DOMAIN-SUFFIX,composed-virus.pro
 DOMAIN-SUFFIX,composurepossess.com
-DOMAIN-SUFFIX,comprabanner.it
 DOMAIN-SUFFIX,compregimmerse.qpon
 DOMAIN-SUFFIX,comprehendbighearted.com
 DOMAIN-SUFFIX,comprehendpaying.com
@@ -61831,6 +61832,7 @@ DOMAIN-SUFFIX,jsretra.com
 DOMAIN-SUFFIX,jsrlfg.com
 DOMAIN-SUFFIX,jss.tvzhe.com
 DOMAIN-SUFFIX,jssd.uumeitu.com
+DOMAIN-SUFFIX,jssdk.fogavokygysypa.com
 DOMAIN-SUFFIX,jssdk.fozekikikiminu.com
 DOMAIN-SUFFIX,jssdk.modusygunaciro.com
 DOMAIN-SUFFIX,jssdk.sivycafybemude.com
@@ -75865,7 +75867,6 @@ DOMAIN-SUFFIX,news-balica.com
 DOMAIN-SUFFIX,news-bigefu.com
 DOMAIN-SUFFIX,news-bitivu.cc
 DOMAIN-SUFFIX,news-bizowa.com
-DOMAIN-SUFFIX,news-bobeho.com
 DOMAIN-SUFFIX,news-butoto.com
 DOMAIN-SUFFIX,news-buzz.cc
 DOMAIN-SUFFIX,news-capufu.com
@@ -78315,6 +78316,7 @@ DOMAIN-SUFFIX,offeringchewjean.com
 DOMAIN-SUFFIX,offeringsurvey.com
 DOMAIN-SUFFIX,offerjuice.me
 DOMAIN-SUFFIX,offerpoint.net
+DOMAIN-SUFFIX,offers.ltsc-has.com
 DOMAIN-SUFFIX,offersapp.in
 DOMAIN-SUFFIX,offersbid.com
 DOMAIN-SUFFIX,offersbid.net
@@ -92862,6 +92864,7 @@ DOMAIN-SUFFIX,send.preply.com
 DOMAIN-SUFFIX,sendexcepting.com
 DOMAIN-SUFFIX,sendgrid.employeelinkapp.com
 DOMAIN-SUFFIX,sendlane.com
+DOMAIN-SUFFIX,sendmepixel.com
 DOMAIN-SUFFIX,sendmepush.com
 DOMAIN-SUFFIX,sendsay.ru
 DOMAIN-SUFFIX,sendszizania.qpon

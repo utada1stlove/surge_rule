@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Docker/Docker.list
 # name: docker
-# fetched-at: 2026-12-19T01:16:51.339Z
+# fetched-at: 2026-12-20T00:55:49.005Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-19T01:16:52.228Z
-# deduped-against: diy+generated (334518 rules)
+# deduped-at: 2026-12-20T00:55:50.097Z
+# deduped-against: diy+generated (334874 rules)
 
 DOMAIN,d1q6f0aelx0por.cloudfront.net
 DOMAIN,d2wy8f7a9ursnm.cloudfront.net

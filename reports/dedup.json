@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:16:52.236Z",
+  "generated_at": "2026-12-20T00:55:50.110Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 334418,
+    "generated": 334774,
     "vendor": 298396,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175704,
-    "total_shadowed": 175851,
+    "shadowed_vendor": 175701,
+    "total_shadowed": 175848,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 117432,
-        "removed": 173742
+        "after": 117435,
+        "removed": 173739
       },
       "anthropic.list": {
         "before": 3,

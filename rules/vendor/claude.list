@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list
 # name: claude
-# fetched-at: 2026-12-19T01:16:48.473Z
+# fetched-at: 2026-12-20T00:55:45.924Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,cdn.usefathom.com
