@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PayPal/PayPal.list
 # name: paypal
-# fetched-at: 2026-12-20T00:55:46.016Z
+# fetched-at: 2026-12-21T01:15:45.819Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN-KEYWORD,paypal

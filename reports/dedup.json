@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:55:50.110Z",
+  "generated_at": "2026-12-21T01:15:48.850Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,8 +7,8 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 334774,
-    "vendor": 298396,
+    "generated": 335444,
+    "vendor": 298395,
     "shadowed_generated": 147,
     "shadowed_vendor": 175701,
     "total_shadowed": 175848,
@@ -139,8 +139,8 @@
         "removed": 5
       },
       "skk-china-ip.list": {
-        "before": 3856,
-        "after": 3856,
+        "before": 3855,
+        "after": 3855,
         "removed": 0
       },
       "skk-domestic.list": {
