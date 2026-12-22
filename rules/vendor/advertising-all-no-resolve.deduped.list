@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-21T01:15:47.064Z
+# fetched-at: 2026-12-22T03:19:19.707Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-21T01:15:48.819Z
-# deduped-against: diy+generated (335544 rules)
+# deduped-at: 2026-12-22T03:19:21.816Z
+# deduped-against: diy+generated (335828 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -43293,6 +43293,7 @@ DOMAIN-SUFFIX,egoismillogicaldegradation.com
 DOMAIN-SUFFIX,egoisminfinite.com
 DOMAIN-SUFFIX,egoismundonefifth.com
 DOMAIN-SUFFIX,egolina.com
+DOMAIN-SUFFIX,egooad.com
 DOMAIN-SUFFIX,egopiyqfyhuvf.site
 DOMAIN-SUFFIX,egori.xyz
 DOMAIN-SUFFIX,egotizeoxgall.com
@@ -51821,6 +51822,7 @@ DOMAIN-SUFFIX,gocheewimtie.xyz
 DOMAIN-SUFFIX,gochiftouts.net
 DOMAIN-SUFFIX,gocolow.com
 DOMAIN-SUFFIX,gocomparisongarrison.com
+DOMAIN-SUFFIX,gocye.com
 DOMAIN-SUFFIX,god.vsee.me
 DOMAIN-SUFFIX,godating.pw
 DOMAIN-SUFFIX,goddamnhowks.tech
@@ -110632,6 +110634,7 @@ DOMAIN-SUFFIX,wiediceberg.uno
 DOMAIN-SUFFIX,wiela-kig.com
 DOMAIN-SUFFIX,wifescamara.click
 DOMAIN-SUFFIX,wifeskneels.com
+DOMAIN-SUFFIX,wifi33.com
 DOMAIN-SUFFIX,wifijia.net
 DOMAIN-SUFFIX,wifwexbuzhgbp.space
 DOMAIN-SUFFIX,wiganstannaic.world
