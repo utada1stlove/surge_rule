@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:17:59.307Z",
+  "generated_at": "2026-12-24T02:36:36.093Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,11 +7,11 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 336109,
-    "vendor": 298406,
+    "generated": 336447,
+    "vendor": 298409,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175697,
-    "total_shadowed": 175844,
+    "shadowed_vendor": 175700,
+    "total_shadowed": 175847,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
@@ -144,9 +144,9 @@
         "removed": 0
       },
       "skk-domestic.list": {
-        "before": 878,
+        "before": 881,
         "after": 183,
-        "removed": 695
+        "removed": 698
       },
       "skk-reject.list": {
         "before": 377,

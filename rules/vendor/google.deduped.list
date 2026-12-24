@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list
 # name: google
-# fetched-at: 2026-12-23T02:17:55.399Z
+# fetched-at: 2026-12-24T02:36:31.384Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-23T02:17:59.298Z
-# deduped-against: diy+generated (336209 rules)
+# deduped-at: 2026-12-24T02:36:36.086Z
+# deduped-against: diy+generated (336547 rules)
 
 DOMAIN,voice.telephony.goog
 DOMAIN-KEYWORD,appspot
