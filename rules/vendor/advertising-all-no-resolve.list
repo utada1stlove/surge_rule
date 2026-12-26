@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-25T02:33:18.620Z
+# fetched-at: 2026-12-26T02:19:52.236Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))

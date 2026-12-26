@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:33:20.459Z",
+  "generated_at": "2026-12-26T02:19:54.763Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 336459,
-    "vendor": 298405,
+    "generated": 336815,
+    "vendor": 298408,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175340,
-    "total_shadowed": 175487,
+    "shadowed_vendor": 175338,
+    "total_shadowed": 175485,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 117799,
-        "removed": 173375
+        "after": 117800,
+        "removed": 173374
       },
       "anthropic.list": {
         "before": 3,
@@ -80,8 +80,8 @@
       },
       "gemini.list": {
         "before": 13,
-        "after": 5,
-        "removed": 8
+        "after": 7,
+        "removed": 6
       },
       "github.list": {
         "before": 31,
@@ -135,12 +135,12 @@
       },
       "reddit.list": {
         "before": 8,
-        "after": 3,
-        "removed": 5
+        "after": 2,
+        "removed": 6
       },
       "skk-china-ip.list": {
-        "before": 3862,
-        "after": 3862,
+        "before": 3865,
+        "after": 3865,
         "removed": 0
       },
       "skk-domestic.list": {
@@ -242,6 +242,11 @@
       "file": "rules/generated/category-ads-all.list"
     },
     {
+      "rule": "DOMAIN-SUFFIX,ai.google.dev",
+      "shadowed_by": "rules/google-ai.list",
+      "file": "rules/generated/category-ai-!cn.list"
+    },
+    {
       "rule": "DOMAIN-SUFFIX,aistudio.google.com",
       "shadowed_by": "rules/google-ai.list",
       "file": "rules/generated/category-ai-!cn.list"
@@ -263,11 +268,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,gemini.google.com",
-      "shadowed_by": "rules/google-ai.list",
-      "file": "rules/generated/category-ai-!cn.list"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,generativelanguage.googleapis.com",
       "shadowed_by": "rules/google-ai.list",
       "file": "rules/generated/category-ai-!cn.list"
     },

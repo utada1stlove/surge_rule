@@ -1,12 +1,14 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list
 # name: gemini
-# fetched-at: 2026-12-25T02:33:16.772Z
+# fetched-at: 2026-12-26T02:19:50.382Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-25T02:33:20.447Z
-# deduped-against: diy+generated (336559 rules)
+# deduped-at: 2026-12-26T02:19:54.751Z
+# deduped-against: diy+generated (336915 rules)
 
+DOMAIN,ai.google.dev
 DOMAIN,makersuite.google.com
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,generativelanguage
 DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
