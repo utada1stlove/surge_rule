@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-26T02:19:52.360Z
+# fetched-at: 2026-12-27T01:29:23.523Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-26T02:19:54.760Z
-# deduped-against: diy+generated (336915 rules)
+# deduped-at: 2026-12-27T01:29:25.821Z
+# deduped-against: diy+generated (336452 rules)
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
@@ -115,6 +115,7 @@ DOMAIN-SUFFIX,kdocs.cn
 DOMAIN-SUFFIX,kfcapp.cn
 DOMAIN-SUFFIX,klook.com
 DOMAIN-SUFFIX,ksurl.cn
+DOMAIN-SUFFIX,kuaishou.cn
 DOMAIN-SUFFIX,leetcode.cn
 DOMAIN-SUFFIX,linkedin.cn
 DOMAIN-SUFFIX,livechina.cn

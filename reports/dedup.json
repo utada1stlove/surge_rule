@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:19:54.763Z",
+  "generated_at": "2026-12-27T01:29:25.824Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 336815,
-    "vendor": 298408,
+    "generated": 336352,
+    "vendor": 298411,
     "shadowed_generated": 147,
-    "shadowed_vendor": 175338,
-    "total_shadowed": 175485,
+    "shadowed_vendor": 175050,
+    "total_shadowed": 175197,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 117800,
-        "removed": 173374
+        "after": 118089,
+        "removed": 173085
       },
       "anthropic.list": {
         "before": 3,
@@ -139,14 +139,14 @@
         "removed": 6
       },
       "skk-china-ip.list": {
-        "before": 3865,
-        "after": 3865,
+        "before": 3866,
+        "after": 3866,
         "removed": 0
       },
       "skk-domestic.list": {
-        "before": 881,
-        "after": 183,
-        "removed": 698
+        "before": 883,
+        "after": 184,
+        "removed": 699
       },
       "skk-reject.list": {
         "before": 377,
@@ -940,11 +940,6 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,0.myikas.com",
-      "shadowed_by": "rules/generated/category-ads-all.list",
-      "file": "rules/vendor/advertising-all-no-resolve.list"
-    },
-    {
-      "rule": "DOMAIN-SUFFIX,0.net.easyjet.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     },
@@ -3425,6 +3420,11 @@
     },
     {
       "rule": "DOMAIN-SUFFIX,123p.kingjamesgospel.com",
+      "shadowed_by": "rules/generated/category-ads-all.list",
+      "file": "rules/vendor/advertising-all-no-resolve.list"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,123p.kingsofkauffman.com",
       "shadowed_by": "rules/generated/category-ads-all.list",
       "file": "rules/vendor/advertising-all-no-resolve.list"
     }
