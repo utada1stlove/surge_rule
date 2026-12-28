@@ -1,15 +1,17 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-27T01:29:23.523Z
+# fetched-at: 2026-12-28T02:08:03.599Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-27T01:29:25.821Z
-# deduped-against: diy+generated (336452 rules)
+# deduped-at: 2026-12-28T02:08:05.502Z
+# deduped-against: diy+generated (336843 rules)
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
 DOMAIN,app.viayoo.com
 DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
+DOMAIN,autopatchcn.bhsr.com
+DOMAIN,autopatchcn.juequling.com
 DOMAIN,b23.tv
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN,challenges.cloudflare-cn.com
@@ -25,6 +27,7 @@ DOMAIN,i.dell.com
 DOMAIN,kms.03k.org
 DOMAIN,lv.queniujq.cn
 DOMAIN,media.cdn.queniuqe.com
+DOMAIN,mirrors.huaweicloud.com
 DOMAIN,ocsp.globalsign.com
 DOMAIN,ocsp2.globalsign.com
 DOMAIN,res.viayoo.com
@@ -49,9 +52,13 @@ DOMAIN-SUFFIX,88y.cn
 DOMAIN-SUFFIX,9game.cn
 DOMAIN-SUFFIX,ac.cn
 DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,adcdownload.apple.com
 DOMAIN-SUFFIX,addlink.cn
 DOMAIN-SUFFIX,alios.cn
 DOMAIN-SUFFIX,alipay.cn
+DOMAIN-SUFFIX,aod.itunes.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,appldnld.g.aaplimg.com
 DOMAIN-SUFFIX,aqara.cn
 DOMAIN-SUFFIX,assets.msn.cn
 DOMAIN-SUFFIX,authing.cn
@@ -64,6 +71,9 @@ DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,bulicdn2.com
 DOMAIN-SUFFIX,bytecdn.cn
 DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com
+DOMAIN-SUFFIX,cds.apple.com
+DOMAIN-SUFFIX,cdsassets.apple.com
 DOMAIN-SUFFIX,chinaunicom.cn
 DOMAIN-SUFFIX,cloudglab.com
 DOMAIN-SUFFIX,cls.cn
@@ -80,11 +90,17 @@ DOMAIN-SUFFIX,com.cn
 DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,csdnimg.cn
 DOMAIN-SUFFIX,dbankcdn.cn
+DOMAIN-SUFFIX,dbankedge.cn
+DOMAIN-SUFFIX,devstreaming-cdn.apple.com
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,digicert.cn
 DOMAIN-SUFFIX,dl.bscstorage.net
 DOMAIN-SUFFIX,dl.eccdnx.com
 DOMAIN-SUFFIX,dl.pinyuncloud.com
+DOMAIN-SUFFIX,download.developer.apple.com
+DOMAIN-SUFFIX,download.parallels.cn
+DOMAIN-SUFFIX,download.prss.microsoft.com
+DOMAIN-SUFFIX,downloads.prss.microsoft.com
 DOMAIN-SUFFIX,dwz.cn
 DOMAIN-SUFFIX,dxy.cn
 DOMAIN-SUFFIX,ebay.cn
@@ -103,10 +119,13 @@ DOMAIN-SUFFIX,huanqiucdn.cn
 DOMAIN-SUFFIX,huawei.cn
 DOMAIN-SUFFIX,huolala.cn
 DOMAIN-SUFFIX,hwccpc.cn
+DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,i4.cn
 DOMAIN-SUFFIX,iconfont.cn
 DOMAIN-SUFFIX,id6.com
 DOMAIN-SUFFIX,infoq.cn
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,ipanda.cn
 DOMAIN-SUFFIX,itc.cn
 DOMAIN-SUFFIX,jiguang.cn
@@ -123,25 +142,32 @@ DOMAIN-SUFFIX,m1905.cn
 DOMAIN-SUFFIX,maoyun.tv
 DOMAIN-SUFFIX,mcd.cn
 DOMAIN-SUFFIX,meizu.cn
+DOMAIN-SUFFIX,mesu.apple.com
 DOMAIN-SUFFIX,mifile.cn
 DOMAIN-SUFFIX,migu.cn
 DOMAIN-SUFFIX,mobileservice.cn
 DOMAIN-SUFFIX,mrw.so
+DOMAIN-SUFFIX,mvod.itunes.apple.com
 DOMAIN-SUFFIX,mybank.cn
 DOMAIN-SUFFIX,neea.cn
 DOMAIN-SUFFIX,neixin.cn
 DOMAIN-SUFFIX,net.cn
 DOMAIN-SUFFIX,news.cn
+DOMAIN-SUFFIX,nexitech.cn
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,nmc.cn
 DOMAIN-SUFFIX,nubia.cn
+DOMAIN-SUFFIX,officecdnmac.microsoft.com
 DOMAIN-SUFFIX,officewebapps.cn
 DOMAIN-SUFFIX,oneplus.cn
 DOMAIN-SUFFIX,onlinedown.com
 DOMAIN-SUFFIX,oppo.cn
 DOMAIN-SUFFIX,opposhop.cn
 DOMAIN-SUFFIX,org.cn
+DOMAIN-SUFFIX,oscdn.apple.com
 DOMAIN-SUFFIX,osgeo.cn
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,outlook.cn
 DOMAIN-SUFFIX,php.cn
 DOMAIN-SUFFIX,pplive.cn
@@ -158,7 +184,11 @@ DOMAIN-SUFFIX,sm.cn
 DOMAIN-SUFFIX,soulapp.cn
 DOMAIN-SUFFIX,steam.clngaa.com
 DOMAIN-SUFFIX,steam.ksyna.com
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
 DOMAIN-SUFFIX,suning.cn
+DOMAIN-SUFFIX,swcdn.apple.com
+DOMAIN-SUFFIX,swcdn.g.aaplimg.com
+DOMAIN-SUFFIX,swdist.apple.com
 DOMAIN-SUFFIX,t.cn
 DOMAIN-SUFFIX,t3go.cn
 DOMAIN-SUFFIX,taptap.cn
@@ -171,6 +201,8 @@ DOMAIN-SUFFIX,uc.cn
 DOMAIN-SUFFIX,uczzd.cn
 DOMAIN-SUFFIX,udesk.cn
 DOMAIN-SUFFIX,udqqimg.com
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,west.cn
 DOMAIN-SUFFIX,wmsj.cn

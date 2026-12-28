@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-27T01:29:21.740Z
+# fetched-at: 2026-12-28T02:08:02.156Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-27T01:29:25.821Z
-# deduped-against: diy+generated (336452 rules)
+# deduped-at: 2026-12-28T02:08:05.502Z
+# deduped-against: diy+generated (336843 rules)
 
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,api-js.mixpanel.com

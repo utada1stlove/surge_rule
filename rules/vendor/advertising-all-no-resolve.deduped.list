@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising_All_No_Resolve.list
 # name: advertising-all-no-resolve
-# fetched-at: 2026-12-27T01:29:23.400Z
+# fetched-at: 2026-12-28T02:08:03.464Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-27T01:29:25.781Z
-# deduped-against: diy+generated (336452 rules)
+# deduped-at: 2026-12-28T02:08:05.452Z
+# deduped-against: diy+generated (336843 rules)
 
 AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
 DOMAIN,0.code.cotsta.ru
@@ -59338,6 +59338,7 @@ DOMAIN-SUFFIX,intent.goodgearguide.com.au
 DOMAIN-SUFFIX,intent.macworld.co.uk
 DOMAIN-SUFFIX,intent.pcworld.idg.com.au
 DOMAIN-SUFFIX,intent.techadvisor.com
+DOMAIN-SUFFIX,intenthq.com
 DOMAIN-SUFFIX,intentionalintention.com
 DOMAIN-SUFFIX,intentionallyathwart.com
 DOMAIN-SUFFIX,intentionsarson.com
