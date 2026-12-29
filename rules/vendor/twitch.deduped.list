@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitch/Twitch.list
 # name: twitch
-# fetched-at: 2026-12-28T02:08:01.329Z
+# fetched-at: 2026-12-29T04:13:05.350Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-28T02:08:05.504Z
-# deduped-against: diy+generated (336843 rules)
+# deduped-at: 2026-12-29T04:13:08.106Z
+# deduped-against: diy+generated (337253 rules)
 
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-SUFFIX,twitch-ext.rootonline.de

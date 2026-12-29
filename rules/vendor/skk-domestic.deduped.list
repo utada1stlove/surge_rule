@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2026-12-28T02:08:03.599Z
+# fetched-at: 2026-12-29T04:13:06.643Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-28T02:08:05.502Z
-# deduped-against: diy+generated (336843 rules)
+# deduped-at: 2026-12-29T04:13:08.105Z
+# deduped-against: diy+generated (337253 rules)
 
 DOMAIN,acg.tv
 DOMAIN,app.jianguoyun.com
