@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-29T04:13:05.596Z
+# fetched-at: 2026-12-30T02:40:56.793Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-29T04:13:08.105Z
-# deduped-against: diy+generated (337253 rules)
+# deduped-at: 2026-12-30T02:41:00.250Z
+# deduped-against: diy+generated (340372 rules)
 
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,api-js.mixpanel.com
@@ -76,15 +76,11 @@ DOMAIN,ttnet-doh.larksuite.com
 DOMAIN,udns.weixin.qq.com
 DOMAIN-KEYWORD,-ad.a.yximgs.com
 DOMAIN-KEYWORD,-ad.ixigua.com
-DOMAIN-KEYWORD,-ad.sm.cn
-DOMAIN-KEYWORD,-ad.video.yximgs.com
-DOMAIN-KEYWORD,-ad.wtzw.com
 DOMAIN-KEYWORD,-adnow.com
 DOMAIN-KEYWORD,-adrevenue.appsflyersdk.com
 DOMAIN-KEYWORD,-ads.realmemobile.com
 DOMAIN-KEYWORD,-analytics-events.apple.com
 DOMAIN-KEYWORD,-attr.appsflyersdk.com
-DOMAIN-KEYWORD,-be-pack-sign.pglstatp-toutiao.com
 DOMAIN-KEYWORD,-be-pack.pglstatp-toutiao.com
 DOMAIN-KEYWORD,-business.vodafone.com
 DOMAIN-KEYWORD,-fin.meituan.com
@@ -251,7 +247,6 @@ DOMAIN-SUFFIX,holacdn.com
 DOMAIN-SUFFIX,holashop.org
 DOMAIN-SUFFIX,httpdns.aliyuncs.com
 DOMAIN-SUFFIX,httpdns.c.163.com
-DOMAIN-SUFFIX,httpdns.n.netease.com
 DOMAIN-SUFFIX,httpdns.qcloud.com
 DOMAIN-SUFFIX,hut1.ru
 DOMAIN-SUFFIX,juejin.cn
