@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Instagram/Instagram.list
 # name: instagram
-# fetched-at: 2026-12-31T02:40:25.620Z
+# fetched-at: 2027-01-01T02:43:31.017Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-31T02:40:30.301Z
-# deduped-against: diy+generated (340691 rules)
+# deduped-at: 2027-01-01T02:43:35.610Z
+# deduped-against: diy+generated (341097 rules)
 
 DOMAIN-KEYWORD,instagram
 DOMAIN-SUFFIX,cdninstagram.com

@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list
 # name: onedrive
-# fetched-at: 2026-12-31T02:40:28.668Z
+# fetched-at: 2027-01-01T02:43:34.161Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2026-12-31T02:40:30.302Z
-# deduped-against: diy+generated (340691 rules)
+# deduped-at: 2027-01-01T02:43:35.611Z
+# deduped-against: diy+generated (341097 rules)
 
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,onedrive

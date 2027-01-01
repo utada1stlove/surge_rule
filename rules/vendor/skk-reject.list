@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/reject.conf
 # name: skk-reject
-# fetched-at: 2026-12-31T02:40:27.139Z
+# fetched-at: 2027-01-01T02:43:32.087Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,aedns.weixin.qq.com
