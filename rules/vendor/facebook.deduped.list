@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Facebook/Facebook.list
 # name: facebook
-# fetched-at: 2027-01-01T02:43:30.905Z
+# fetched-at: 2027-01-02T02:41:19.697Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2027-01-01T02:43:35.608Z
-# deduped-against: diy+generated (341097 rules)
+# deduped-at: 2027-01-02T02:41:24.007Z
+# deduped-against: diy+generated (341558 rules)
 
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn

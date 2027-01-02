@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:43:35.620Z",
+  "generated_at": "2027-01-02T02:41:24.015Z",
   "priority": [
     "diy (rules/*.list)",
     "generated (rules/generated/*.list)",
@@ -7,16 +7,16 @@
   ],
   "counts": {
     "diy": 247,
-    "generated": 340997,
-    "vendor": 298454,
+    "generated": 341458,
+    "vendor": 298458,
     "shadowed_generated": 147,
-    "shadowed_vendor": 174403,
-    "total_shadowed": 174550,
+    "shadowed_vendor": 174401,
+    "total_shadowed": 174548,
     "deduped_vendor": {
       "advertising-all-no-resolve.list": {
         "before": 291174,
-        "after": 118759,
-        "removed": 172415
+        "after": 118761,
+        "removed": 172413
       },
       "anthropic.list": {
         "before": 3,
@@ -29,8 +29,8 @@
         "removed": 0
       },
       "apple-services.list": {
-        "before": 25,
-        "after": 25,
+        "before": 29,
+        "after": 29,
         "removed": 0
       },
       "apple-tv.list": {

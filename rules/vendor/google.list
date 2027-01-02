@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list
 # name: google
-# fetched-at: 2027-01-01T02:43:31.561Z
+# fetched-at: 2027-01-02T02:41:20.255Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,voice.telephony.goog

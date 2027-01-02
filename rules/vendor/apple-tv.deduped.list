@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AppleTV/AppleTV.list
 # name: apple-tv
-# fetched-at: 2027-01-01T02:43:33.882Z
+# fetched-at: 2027-01-02T02:41:22.386Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2027-01-01T02:43:35.605Z
-# deduped-against: diy+generated (341097 rules)
+# deduped-at: 2027-01-02T02:41:24.005Z
+# deduped-against: diy+generated (341558 rules)
 
 DOMAIN,hls-amt.itunes.apple.com
 DOMAIN,hls.itunes.apple.com

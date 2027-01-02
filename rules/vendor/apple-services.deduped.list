@@ -1,9 +1,9 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # name: apple-services
-# fetched-at: 2027-01-01T02:43:33.814Z
+# fetched-at: 2027-01-02T02:41:22.311Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2027-01-01T02:43:35.604Z
-# deduped-against: diy+generated (341097 rules)
+# deduped-at: 2027-01-02T02:41:24.004Z
+# deduped-against: diy+generated (341558 rules)
 
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-cloudkit.com
@@ -22,6 +22,10 @@ DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,organicfruitapps.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
 IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR6,2403:300:a42::/48,no-resolve
+IP-CIDR6,2403:300:a51::/48,no-resolve
+IP-CIDR6,2620:149:a44::/48,no-resolve
+IP-CIDR6,2a01:b740:a42::/48,no-resolve
 PROCESS-NAME,CoreLocationAgent
 PROCESS-NAME,WeatherWidget
 PROCESS-NAME,apsd

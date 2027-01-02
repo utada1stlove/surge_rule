@@ -1,9 +1,9 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Reddit/Reddit.list
 # name: reddit
-# fetched-at: 2027-01-01T02:43:31.531Z
+# fetched-at: 2027-01-02T02:41:20.239Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
-# deduped-at: 2027-01-01T02:43:35.612Z
-# deduped-against: diy+generated (341097 rules)
+# deduped-at: 2027-01-02T02:41:24.010Z
+# deduped-against: diy+generated (341558 rules)
 
 DOMAIN-SUFFIX,reddituploads.com.cdn-cf.behance.net
 DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com

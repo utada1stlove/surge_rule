@@ -1,6 +1,6 @@
 # Vendored from https://ruleset.skk.moe/List/non_ip/domestic.conf
 # name: skk-domestic
-# fetched-at: 2027-01-01T02:43:33.646Z
+# fetched-at: 2027-01-02T02:41:22.163Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN,acg.tv

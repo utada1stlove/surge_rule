@@ -1,6 +1,6 @@
 # Vendored from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/PikPak/PikPak.list
 # name: pikpak
-# fetched-at: 2027-01-01T02:43:34.416Z
+# fetched-at: 2027-01-02T02:41:22.984Z
 # Do not edit manually; regenerate with tools/sync-external.mjs.
 
 DOMAIN-KEYWORD,mypikpak
